@@ -1,12 +1,14 @@
-# CNL_SUBS
+## CNL_SUBS
 
-## Description
+### Description
 
-Appends potion effects when item lists are displayed.
+Appends potion effects to console line when item lists are displayed.
 
 Data was pulled from [JuggleBlood's potion WinTin.Net script](http://www.slothmud.org/forum/viewtopic.php?f=15&t=1760).
 
-## Installation
+![screenshot](images/cnl_subs.png)
+
+### Installation
 
 Download 
 
