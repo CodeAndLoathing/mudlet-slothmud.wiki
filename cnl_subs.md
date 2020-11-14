@@ -1,5 +1,3 @@
-## CNL_SUBS
-
 ### Description
 
 Appends potion effects to console line when item lists are displayed.
