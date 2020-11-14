@@ -10,10 +10,10 @@ Data was pulled from [JuggleBlood's potion WinTin.Net script](http://www.slothmu
 
 ### Installation
 
-1. Download **cnl_subs.zip** from [releases/latest](https://github.com/CodeAndLoathing/mudlet-slothmud/releases/latest)
+1. Download **[cnl_subs.zip](https://github.com/CodeAndLoathing/mudlet-slothmud/releases/latest/download/cnl_subs.zip)** from [releases/latest](https://github.com/CodeAndLoathing/mudlet-slothmud/releases/latest)
 
-2. Extract cnl_subs.xml
+2. Extract cnl_subs.xml from zip.
 
-3. Use Mudlet the **package manager** to **install** or **uninstall** 
+3. Use Mudlet the **package manager** to **install** or **uninstall** the xml file. 
 
 Package has **script** and **trigger** folders named **"cnl_subs"**
