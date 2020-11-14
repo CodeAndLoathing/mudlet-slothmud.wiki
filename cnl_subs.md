@@ -12,4 +12,4 @@ Data was pulled from [JuggleBlood's potion WinTin.Net script](http://www.slothmu
 
 Download 
 
-Package has a script and trigger folders named "cnl_subs"
+Package has **script** and **trigger** folders named **"cnl_subs"**
