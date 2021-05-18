@@ -11,8 +11,14 @@ This repo contains my personal mudlet packages and other resources for [slothmud
 |[win_group](win_group)|GROUP info displayed in adjustable container
 
 # Maps
-## VK
-|Area|Downloads
-|---|---
-|Chessboard|[pdf](https://raw.githubusercontent.com/wiki/CodeAndLoathing/mudlet-slothmud/images/Map_VK_Chessboard.pdf)  [png](https://raw.githubusercontent.com/wiki/CodeAndLoathing/mudlet-slothmud/images/Map_VK_Chessboard.png) [ds](https://raw.githubusercontent.com/wiki/CodeAndLoathing/mudlet-slothmud/images/Map_VK_Chessboard.ds)
+
+|Area               |Downloads      |Runs
+|---                |---            |---
+| **VK**
+|Chessboard         |[pdf](https://raw.githubusercontent.com/wiki/CodeAndLoathing/mudlet-slothmud/images/Map_VK_Chessboard.pdf)  [png](https://raw.githubusercontent.com/wiki/CodeAndLoathing/mudlet-slothmud/images/Map_VK_Chessboard.png) [ds](https://raw.githubusercontent.com/wiki/CodeAndLoathing/mudlet-slothmud/images/Map_VK_Chessboard.ds)
 |Smurfs|[pdf](https://raw.githubusercontent.com/wiki/CodeAndLoathing/mudlet-slothmud/images/Map_VK_SmurfVillage_NonSmurfy.pdf) [png](https://raw.githubusercontent.com/wiki/CodeAndLoathing/mudlet-slothmud/images/Map_VK_SmurfVillage_NonSmurfy.png) [ds](https://raw.githubusercontent.com/wiki/CodeAndLoathing/mudlet-slothmud/images/Map_VK_SmurfVillage_NonSmurfy.ds)
+| **AH**
+| Deep Seam         |               |
+| Rakust            |               |
+| **BH**
+| Heliopolis        |               |
