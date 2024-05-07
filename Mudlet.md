@@ -14,3 +14,4 @@ A collection of Mudlet Scripts for Sloth
 
 ## Other Resources
 * [Official SlothMUD Forum - Mudlet Channel](http://www.slothmud.org/forum/viewforum.php?f=39)
+* [Official SlothMUD Mudlet Tools](http://www.slothmud.org/mudlet-tools/)
