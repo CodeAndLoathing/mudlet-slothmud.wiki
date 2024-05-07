@@ -24,7 +24,7 @@ See for more info on adjustable containers:
 
 
 
-![screenshot](images/win_group.png)
+![screenshot](files/win_group.png)
 
 ## Installation
 
