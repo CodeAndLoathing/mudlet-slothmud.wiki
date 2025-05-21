@@ -23,3 +23,5 @@ These maps were made in Dungeon Scrawl - a free web based tool for making maps.
 .ds1 files can be loaded in the version @ https://probabletrain.itch.io/dungeon-scrawl
 
 .ds2 files can be loaded in the version @ https://www.dungeonscrawl.com/
+
+some map icons sourced from https://game-icons.net/
