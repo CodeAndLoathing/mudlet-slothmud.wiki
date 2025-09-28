@@ -6,7 +6,7 @@
 
 Bandit's SlothMap script and map data
 
-Read time position tracking on Bandit's map data (read-only) and double clicking on map speedwalk.
+Real time position tracking on Bandit's map data (read-only) and double clicking on map speedwalk.
 
 ![screenshot](files/SlothMap.png)
 
