@@ -1,4 +1,11 @@
+- [Description](#description)
+- [Installation](#installation)
+
+
+
 ## Description
+
+![screenshot](files/win_affects.png)
 
 Displays current msdp CHARACTER_AFFECTS information in an adjustable container (window).
 
@@ -22,9 +29,6 @@ See for more info on adjustable containers:
 * https://wiki.mudlet.org/w/manual:geyser#Adjustable.Container
 * https://www.mudlet.org/geyser/files/geyser/AdjustableContainer.html
 
-
-
-![screenshot](files/win_affects.png)
 
 ## Installation
 
