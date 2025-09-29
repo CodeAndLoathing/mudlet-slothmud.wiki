@@ -1,3 +1,6 @@
+> [!WARNING]
+> This package is deprecated since all the voting sites seem to have died.
+
 ## Description
 
 Displays a large clickable banner on login or reconnect reminding you to vote for SlothMUD if it has been more than 12 hours since you last clicked the banner. 
@@ -8,7 +11,7 @@ If installed as a module (instead of a package) on multiple profiles it will tra
 
 Currently this package only has an entry for TMS since it looks like TMC has been defunct for a year with no sign of being fixed.
 
-![screenshot](images/vote.png)
+![screenshot](files/vote.png)
 
 ## Installation
 
