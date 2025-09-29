@@ -21,8 +21,8 @@ Real time position tracking on Bandit's map data (read-only) and double clicking
 
    This is a per-profile setting. If you create new profiles you may have to enable it for those too.
 
-   > [!WARNING]
-   > If you change this setting it won't take affect until you reconnect to the mud.
+   >[!WARNING]
+   >If you change this setting it won't take affect until you reconnect to the mud.
    
 2. Uninstall the generic mapper package
 
