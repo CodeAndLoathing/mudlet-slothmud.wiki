@@ -1,3 +1,5 @@
+Some easy Spirit of Conquest hand-ins of common and high-value items
+
 ```
 -- hex
 a hexagonal shaped token        	   173052	Desert of Despair
