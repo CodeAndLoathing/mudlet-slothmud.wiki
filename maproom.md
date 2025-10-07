@@ -76,7 +76,7 @@
 ## BH Maps
 | Area                                                                                    | Run                                                                                    |
 | --------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
-| [Bal Harbor Town](maproom/BH_Bal_Harbor_Town.png)                                       | **recall** / gate innkeeper-shayne                                                     |
+| [Bal Harbor Town](maproom/BH_Bal_Harbor_Town.png)                                       | **recall** <br/> gate innkeeper-shayne                                                 |
 | [Asylum, The](maproom/BH_Asylum,_The.png)                                               | .4e5n3e                                                                                |
 | [Bal Harbor Army Encampment](maproom/BH_Bal_Harbor_Army_Encampment.png)                 | .4e6n                                                                                  |
 | [Blood Requiem](maproom/BH_Blood_Requiem.png)                                           | .13e2s3es2e7sdwne                                                                      |
@@ -204,7 +204,7 @@
 ## LY Maps
 | Area                                                                                                   | Run                                                                                                                                                               |
 | ------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [Lyme Town](maproom/Ly_Lyme_Town.png)                                                                  | **recall** / gate innkeeper-seamus                                                                                                                                |
+| [Lyme Town](maproom/Ly_Lyme_Town.png)                                                                  | **recall** <br/> gate innkeeper-seamus                                                                                                                            |
 | [ Ly Poseidon's Realm,Ly Sewers of Lyme, The](maproom/_Ly_Poseidon's_Realm,Ly_Sewers_of_Lyme,_The.png) |                                                                                                                                                                   |
 | [Castle Todesengel](maproom/Ly_Castle_Todesengel.png)                                                  | use [pink invitation](https://eq.slothmud.org/?search=castle+pink+invitation) on Lyme                                                                             |
 | [Ch'ung Kuo](maproom/Ly_Ch'ung_Kuo.png)                                                                | Buy a golden ticket from the Ticket girl. Board the Chan or the Nautilus and boat over / gate temple-abbot                                                        |
@@ -305,7 +305,7 @@
 ## VK Maps
 | Area                                                                             | Run                                                                   |
 | -------------------------------------------------------------------------------- | --------------------------------------------------------------------- |
-| [Newbatia](maproom/Vk_Newbatia.png)                                              | **recall** / gate innkeeper-shelda                                    |
+| [Newbatia](maproom/Vk_Newbatia.png)                                              | **recall** <br/> gate innkeeper-shelda                                |
 | [Autumnal Forest](maproom/Vk_Autumnal_Forest.png)                                | .10nenw5n6w7n                                                         |
 | [Blaster's Temple](maproom/Vk_Blaster's_Temple.png)                              | .9nw                                                                  |
 | [Burbalangs](maproom/Vk_Burbalangs.png)                                          | .6n5eses                                                              |
