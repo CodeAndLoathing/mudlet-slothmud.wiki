@@ -76,9 +76,9 @@
 ## BH Maps
 | Area                                                                                    | Run                                                                                    |
 | --------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
+| [Bal Harbor Town](maproom/BH_Bal_Harbor_Town.png)                                       | **recall** / gate innkeeper-shayne                                                     |
 | [Asylum, The](maproom/BH_Asylum,_The.png)                                               | .4e5n3e                                                                                |
 | [Bal Harbor Army Encampment](maproom/BH_Bal_Harbor_Army_Encampment.png)                 | .4e6n                                                                                  |
-| [Bal Harbor Town](maproom/BH_Bal_Harbor_Town.png)                                       | recall / gate innkeeper-shayne                                                         |
 | [Blood Requiem](maproom/BH_Blood_Requiem.png)                                           | .13e2s3es2e7sdwne                                                                      |
 | [Castle of the Family Degrance, The](maproom/BH_Castle_of_the_Family_Degrance,_The.png) | .4e8n6e                                                                                |
 | [Catacombs, The](maproom/BH_Catacombs,_The.png)                                         | .13e3s2e2n                                                                             |
@@ -89,7 +89,7 @@
 | [Darken Wood](maproom/BH_Darken_Wood_Full.png)                                          | .12wn4d4n2e2se                                                                         |
 | [Draconian Lair](maproom/BH_Draconian_Lair.png)                                         | 1e of Tiamat                                                                           |
 | [Draconis Sewers, The](maproom/BH_Draconis_Sewers,_The.png)                             | .e2s2esd                                                                               |
-| [Dragon Mountain, The](maproom/BH_Dragon_Mountain,_The.png)                             | (No Fly); .24wn3w3uwsune; (Need Fly); exam gem                                         |
+| [Dragon Mountain, The](maproom/BH_Dragon_Mountain,_The.png)                             | \<No Fly\>; .24wn3w3uwsune; \<Need Fly\>; exam gem                                     |
 | [Duergar Caverns](maproom/BH_Duergar_Caverns.png)                                       | .e2s2esd2s3es                                                                          |
 | [Eastern Roadway, The](maproom/BH_Eastern_Roadway,_The.png)                             | .9e                                                                                    |
 | [Eden](maproom/BH_Eden.png)                                                             | (Need Fly);.15e3s2u2n2eu3e2s2e3u                                                       |
@@ -106,7 +106,7 @@
 | [Jungle, The](maproom/BH_Jungle,_The.png)                                               | .3w                                                                                    |
 | [Kara'sa](maproom/BH_Kara'sa.png)                                                       | .4e10nw4n3w7n3wn                                                                       |
 | [Kings Bazaar](maproom/BH_Kings_Bazaar.png)                                             | .13e7se5s                                                                              |
-| [Kuo-Toan Hamlet](maproom/BH_Kuo-Toan_Hamlet.png)                                       | (Need Water Breathing); .e3s2es                                                        |
+| [Kuo-Toan Hamlet](maproom/BH_Kuo-Toan_Hamlet.png)                                       | \<Need Water Breathing\>; .e3s2es                                                      |
 | [Lair of the Succubi](maproom/BH_Lair_of_the_Succubi.png)                               |                                                                                        |
 | [Land of the Firenewts](maproom/BH_Land_of_the_Firenewts.png)                           | .4wsw3se3s                                                                             |
 | [Lycanthropia](maproom/BH_Lycanthropia.png)                                             | .13e2s3es2e3s                                                                          |
@@ -124,7 +124,7 @@
 | [Temple of the Sun and Jungle](maproom/BH_Sun_Temple_Jungle.png)                        | .6w2u3sd6s; open door; .s                                                              |
 | [Temple of the Wind](maproom/BH_Temple_of_the_Wind.png)                                 | .e3n5e3nenenen                                                                         |
 | [Thordfalan Slavers](maproom/BH_Thordfalan_Slavers.png)                                 | .4e10nw4n4w                                                                            |
-| [Thordfalan Volcano, The](maproom/BH_Thordfalan_Volcano,_The.png)                       | (No Fly); .25e6neden; open gate; .6e;open gate; .e2ue; climb up; climb up              |
+| [Thordfalan Volcano, The](maproom/BH_Thordfalan_Volcano,_The.png)                       | \<No Fly\>; .25e6neden; open gate; .6e;open gate; .e2ue; climb up; climb up            |
 | [Thunder Dome Arena](maproom/BH_Thunder_Dome_Arena.png)                                 | .4e10nw4ne                                                                             |
 | [Tomb of The Forever King](maproom/BH_Tomb_of_The_Forever_King.png)                     | .23w5nu                                                                                |
 | [Town of Drexel, The](maproom/BH_Town_of_Drexel,_The.png)                               | .25e6neden                                                                             |
@@ -202,37 +202,39 @@
 - [Valley of the Mage](maproom/Is_Valley_of_the_Mage.png)
 
 ## LY Maps
-- [ Ly Poseidon's Realm,Ly Sewers of Lyme, The](maproom/_Ly_Poseidon's_Realm,Ly_Sewers_of_Lyme,_The.png)
-- [Castle Todesengel](maproom/Ly_Castle_Todesengel.png)
-- [Ch'ung Kuo](maproom/Ly_Ch'ung_Kuo.png)
-- [Cloud Giants and Crater Lake](maproom/Ly_Cloud_Giants_and_Crater_Lake.png)
-- [Crypt of the Yuan-Ti](maproom/Ly_Crypt_of_the_Yuan-Ti.png)
-- [Den of Thieves](maproom/Ly_Den_of_Thieves.png)
-- [Desert of Despair](maproom/Ly_Desert_of_Despair.png)
-- [Ebony Grove, The](maproom/Ly_Ebony_Grove,_The.png)
-- [Ebony Tower, The](maproom/Ly_Ebony_Tower,_The.png)
-- [Irapuete](maproom/Ly_Irapuete.png)
-- [Lost Cross, The](maproom/Ly_Lost_Cross,_The.png)
-- [Lyme Town](maproom/Ly_Lyme_Town.png)
-- [Lymean Volcano](maproom/Ly_Lymean_Volcano.png)
-- [Mount 'An Mystica](maproom/Ly_Mount_'An_Mystica.png)
-- [Mount 'An Mystica b](maproom/Ly_Mount_'An_Mystica_b.jpg)
-- [Mount Olympus](maproom/Ly_Mount_Olympus.png)
-- [Necropolis of the Undead](maproom/Ly_Necropolis_of_the_Undead.png)
-- [Pagoda](maproom/Ly_Pagoda.png)
-- [Poseidon's Realm](maproom/Ly_Poseidon's_Realm.png)
-- [Ruins Of Gildebruun](maproom/Ly_Ruins_Of_Gildebruun.png)
-- [Sewers of Lyme, The](maproom/Ly_Sewers_of_Lyme,_The.png)
-- [Shadowlands](maproom/Ly_Shadowlands.png)
-- [Subterranean Palace of the Undead](maproom/Ly_Subterranean_Palace_of_the_Undead.png)
-- [Temple of Blood](maproom/Ly_Temple_of_Blood.png)
-- [Temple of Poseidon](maproom/Ly_Temple_of_Poseidon.png)
-- [Temple of Uranus](maproom/Ly_Temple_of_Uranus.png)
-- [Temple of Yuan-Ti](maproom/Ly_Temple_of_Yuan-Ti.png)
-- [The Lost Castle of Kitezh and Kitezh Lake](maproom/Ly_The_Lost_Castle_of_Kitezh_and_Kitezh_Lake.png)
-- [The Spire of Good and Evil](maproom/Ly_The_Spire_of_Good_and_Evil.jpg)
-- [Tiger Temple](maproom/Ly_Tiger_Temple.png)
-- [Valley of Dust and Fire](maproom/Ly_Valley_of_Dust_and_Fire.png)
+| Area                                                                                                   | Run                                                                                                                                                               |
+| ------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Lyme Town](maproom/Ly_Lyme_Town.png)                                                                  | **recall** / gate innkeeper-seamus                                                                                                                                |
+| [ Ly Poseidon's Realm,Ly Sewers of Lyme, The](maproom/_Ly_Poseidon's_Realm,Ly_Sewers_of_Lyme,_The.png) |                                                                                                                                                                   |
+| [Castle Todesengel](maproom/Ly_Castle_Todesengel.png)                                                  | use [pink invitation](https://eq.slothmud.org/?search=castle+pink+invitation) on Lyme                                                                             |
+| [Ch'ung Kuo](maproom/Ly_Ch'ung_Kuo.png)                                                                | Buy a golden ticket from the Ticket girl. Board the Chan or the Nautilus and boat over / gate temple-abbot                                                        |
+| [Cloud Giants and Crater Lake](maproom/Ly_Cloud_Giants_and_Crater_Lake.png)                            | gate Barglumen                                                                                                                                                    |
+| [Crypt of the Yuan-Ti](maproom/Ly_Crypt_of_the_Yuan-Ti.png)                                            | open [ornate bottle](https://eq.slothmud.org/?search=bottle+ornate) on Lyme; .6e2n4s; open crypt w; .w; open coffin; .d2s; open stone; .u3ws; open door; .2e      |
+| [Den of Thieves](maproom/Ly_Den_of_Thieves.png)                                                        | open [magical gateway](https://eq.slothmud.org/?search=gateway+key+magical) on Lyme                                                                               |
+| [Desert of Despair](maproom/Ly_Desert_of_Despair.png)                                                  | open [ornate bottle](https://eq.slothmud.org/?search=bottle+ornate) on Lyme                                                                                       |
+| [Ebony Grove, The](maproom/Ly_Ebony_Grove,_The.png)                                                    | .enenee; push field                                                                                                                                               |
+| [Ebony Tower, The](maproom/Ly_Ebony_Tower,_The.png)                                                    | use [skeleton](https://eq.slothmud.org/?search=skeleton+key+ebony_tower); unlock door n; open door n; .n                                                          |
+| [Irapuete](maproom/Ly_Irapuete.png)                                                                    | Go to the South-East corner of the beach. All South then go all West. Buy a ticket from Pfyst and ride either the Memory or the Sounds to the island of Irapuete. |
+| [Lost Cross, The](maproom/Ly_Lost_Cross,_The.png)                                                      | .s5ed4enwu; open gate; .n; open gate e; .e2ne2ne3n5w                                                                                                              |
+| [Lymean Volcano](maproom/Ly_Lymean_Volcano.png)                                                        | .s5ed4enwu; open gate; .n; close gate s; open gate e; close gate; .e2ne2n3n5wse2sw8sw;                                                                            |
+| [Mount 'An Mystica](maproom/Ly_Mount_'An_Mystica.png)                                                  |                                                                                                                                                                   |
+| [Mount 'An Mystica b](maproom/Ly_Mount_'An_Mystica_b.jpg)                                              |                                                                                                                                                                   |
+| [Mount Olympus](maproom/Ly_Mount_Olympus.png)                                                          |                                                                                                                                                                   |
+| [Necropolis of the Undead](maproom/Ly_Necropolis_of_the_Undead.png)                                    |                                                                                                                                                                   |
+| [Pagoda](maproom/Ly_Pagoda.png)                                                                        |                                                                                                                                                                   |
+| [Poseidon's Realm](maproom/Ly_Poseidon's_Realm.png)                                                    |                                                                                                                                                                   |
+| [Ruins Of Gildebruun](maproom/Ly_Ruins_Of_Gildebruun.png)                                              |                                                                                                                                                                   |
+| [Sewers of Lyme, The](maproom/Ly_Sewers_of_Lyme,_The.png)                                              |                                                                                                                                                                   |
+| [Shadowlands](maproom/Ly_Shadowlands.png)                                                              |                                                                                                                                                                   |
+| [Subterranean Palace of the Undead](maproom/Ly_Subterranean_Palace_of_the_Undead.png)                  |                                                                                                                                                                   |
+| [Temple of Blood](maproom/Ly_Temple_of_Blood.png)                                                      |                                                                                                                                                                   |
+| [Temple of Poseidon](maproom/Ly_Temple_of_Poseidon.png)                                                |                                                                                                                                                                   |
+| [Temple of Uranus](maproom/Ly_Temple_of_Uranus.png)                                                    |                                                                                                                                                                   |
+| [Temple of Yuan-Ti](maproom/Ly_Temple_of_Yuan-Ti.png)                                                  |                                                                                                                                                                   |
+| [The Lost Castle of Kitezh and Kitezh Lake](maproom/Ly_The_Lost_Castle_of_Kitezh_and_Kitezh_Lake.png)  |                                                                                                                                                                   |
+| [The Spire of Good and Evil](maproom/Ly_The_Spire_of_Good_and_Evil.jpg)                                |                                                                                                                                                                   |
+| [Tiger Temple](maproom/Ly_Tiger_Temple.png)                                                            |                                                                                                                                                                   |
+| [Valley of Dust and Fire](maproom/Ly_Valley_of_Dust_and_Fire.png)                                      |                                                                                                                                                                   |
 
 ## SE Maps
 - [Se Clipper](maproom/Se_Clipper.png)
@@ -301,29 +303,28 @@
 - [Xanthippe](maproom/SS_Xanthippe.png)
 
 ## VK Maps
-| Area                                                                                                       | Run                                                                 |
-| ---------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------- |
-| [ Vk Newbatia Downside, Vk Sub-Newbatian Mines](maproom/_Vk_Newbatia_Downside,_Vk_Sub-Newbatian_Mines.png) |                                                                     |
-| [Autumnal Forest](maproom/Vk_Autumnal_Forest.png)                                                          | .10nenw5n6w7n                                                       |
-| [Blaster's Temple](maproom/Vk_Blaster's_Temple.png)                                                        | .9nw                                                                |
-| [Burbalangs](maproom/Vk_Burbalangs.png)                                                                    | .6n5eses                                                            |
-| [Carnival](maproom/Vk_Carnival.jpg)                                                                        | .10nenw6n                                                           |
-| [Cavern of Star City](maproom/Vk_Cavern_of_Star_City.png)                                                  | .sws2ue; open vines; .e                                             |
-| [Chessboard](maproom/VK_Chessboard.png)                                                                    | .10nenen                                                            |
-| [Daar Tempest, The](maproom/Vk_Daar_Tempest,_The.png)                                                      | .3nu                                                                |
-| [Farmstead](maproom/VK_Farmstead.png)                                                                      | .10nenw2ne                                                          |
-| [Fraternal Order of Clowns](maproom/Vk_Fraternal_Order_of_Clowns.png)                                      | .s3w2n2w3n; buy ticket; .n2w6n; <wait for carriage>; enter carriage |
-| [Mandelbrots Mansion](maproom/VK_Mandelbrots_Mansion.png)                                                  | .10nes                                                              |
-| [Medieval Circus](maproom/Vk_Medieval_Circus.png)                                                          | .s3w2n2w3n                                                          |
-| [Mystical Fens](maproom/Vk_Mystical_Fens.png)                                                              | .s3w2n3w                                                            |
-| [Mystical Fens Wyrmling](maproom/VK_Mystical_Fens_Wyrmling.png)                                            | .s3w2n3w                                                            |
-| [Newbatia](maproom/Vk_Newbatia.png)                                                                        | recall / gate innkeeper-shelda                                      |
-| [Newbatia Attics](maproom/Vk_Newbatia_Attics.png)                                                          | .3n4eu                                                              |
-| [Newbatia Downside](maproom/_Vk_Newbatia_Downside,_Vk_Sub-Newbatian_Mines.png)                             | .s3de                                                               |
-| [Newbatia University](maproom/Vk_Newbatia_University.png)                                                  | .1u; enter portal                                                   |
-| [Shadow Playground](maproom/Vk_Shadow_Playground.png)                                                      | .n2es; open shadow; .d                                              |
-| [Smurf Village](maproom/VK_Smurf_Village.png)                                                              | .s3w2n3w3nw; pick branches; open branches; .w                       |
-| [Sub-Newbatian Mines](maproom/_Vk_Newbatia_Downside,_Vk_Sub-Newbatian_Mines.png)                           | .s2de3ne                                                            |
-| [Tiger Glen](maproom/Vk_Tiger_Glen.png)                                                                    | .10nenw5nw                                                          |
-| [Valkyre Gang Hideout](maproom/Vk_Valkyre_Gang_Hideout.png)                                                | .5nwn                                                               |
-| [Waterfall](maproom/Vk_Waterfall.png)                                                                      | .s3w2n3w3nw4ne2un2un                                                |
+| Area                                                                             | Run                                                                   |
+| -------------------------------------------------------------------------------- | --------------------------------------------------------------------- |
+| [Newbatia](maproom/Vk_Newbatia.png)                                              | **recall** / gate innkeeper-shelda                                    |
+| [Autumnal Forest](maproom/Vk_Autumnal_Forest.png)                                | .10nenw5n6w7n                                                         |
+| [Blaster's Temple](maproom/Vk_Blaster's_Temple.png)                              | .9nw                                                                  |
+| [Burbalangs](maproom/Vk_Burbalangs.png)                                          | .6n5eses                                                              |
+| [Carnival](maproom/Vk_Carnival.jpg)                                              | .10nenw6n                                                             |
+| [Cavern of Star City](maproom/Vk_Cavern_of_Star_City.png)                        | .sws2ue; open vines; .e                                               |
+| [Chessboard](maproom/VK_Chessboard.png)                                          | .10nenen                                                              |
+| [Daar Tempest, The](maproom/Vk_Daar_Tempest,_The.png)                            | .3nu                                                                  |
+| [Farmstead](maproom/VK_Farmstead.png)                                            | .10nenw2ne                                                            |
+| [Fraternal Order of Clowns](maproom/Vk_Fraternal_Order_of_Clowns.png)            | .s3w2n2w3n; buy ticket; .n2w6n; \<wait for carriage\>; enter carriage |
+| [Mandelbrots Mansion](maproom/VK_Mandelbrots_Mansion.png)                        | .10nes                                                                |
+| [Medieval Circus](maproom/Vk_Medieval_Circus.png)                                | .s3w2n2w3n                                                            |
+| [Mystical Fens](maproom/Vk_Mystical_Fens.png)                                    | .s3w2n3w                                                              |
+| [Mystical Fens Wyrmling](maproom/VK_Mystical_Fens_Wyrmling.png)                  | .s3w2n3w                                                              |
+| [Newbatia Attics](maproom/Vk_Newbatia_Attics.png)                                | .3n4eu                                                                |
+| [Newbatia Downside](maproom/_Vk_Newbatia_Downside,_Vk_Sub-Newbatian_Mines.png)   | .s3de                                                                 |
+| [Newbatia University](maproom/Vk_Newbatia_University.png)                        | .1u; enter portal                                                     |
+| [Shadow Playground](maproom/Vk_Shadow_Playground.png)                            | .n2es; open shadow; .d                                                |
+| [Smurf Village](maproom/VK_Smurf_Village.png)                                    | .s3w2n3w3nw; pick branches; open branches; .w                         |
+| [Sub-Newbatian Mines](maproom/_Vk_Newbatia_Downside,_Vk_Sub-Newbatian_Mines.png) | .s2de3ne                                                              |
+| [Tiger Glen](maproom/Vk_Tiger_Glen.png)                                          | .10nenw5nw                                                            |
+| [Valkyre Gang Hideout](maproom/Vk_Valkyre_Gang_Hideout.png)                      | .5nwn                                                                 |
+| [Waterfall](maproom/Vk_Waterfall.png)                                            | .s3w2n3w3nw4ne2un2un                                                  |
