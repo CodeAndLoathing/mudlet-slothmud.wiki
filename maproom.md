@@ -1,4 +1,15 @@
-# Maproom Image References
+
+- [AH Maps](#ah-maps)
+- [BH Maps](#bh-maps)
+- [EU Maps](#eu-maps)
+- [Is Maps](#is-maps)
+- [Ly Maps](#ly-maps)
+- [Se Maps](#se-maps)
+- [SS Maps](#ss-maps)
+- [Uncategorized Maps](#uncategorized-maps)
+- [Vk Maps](#vk-maps)
+
+
 
 ## AH Maps
 - [Air Plane](maproom/AH_Air_Plane.png)
@@ -76,8 +87,7 @@
 | [Clouds, The](maproom/BH_Clouds,_The.png)                                               | (need fly);.15e3s2u                                                             |
 | [Crystal Falls](maproom/BH_Crystal_Falls.png)                                           | .4wsw4s                                                                         |
 | [Dark Covenant, The](maproom/BH_Dark_Covenant,_The.png)                                 | .4wsw4sd                                                                        |
-| [Darken Wood](maproom/BH_Darken_Wood.png)                                               | .12wn4d4n2e2se                                                                  |
-| [Darken Wood Full](maproom/BH_Darken_Wood_Full.png)                                     | .12wn4d4n2e2se                                                                  |
+| [Darken Wood](maproom/BH_Darken_Wood_Full.png)                                          | .12wn4d4n2e2se                                                                  |
 | [Draconian Lair](maproom/BH_Draconian_Lair.png)                                         | 1e of Tiamat                                                                    |
 | [Draconis Sewers, The](maproom/BH_Draconis_Sewers,_The.png)                             | .e2s2esd                                                                        |
 | [Dragon Mountain, The](maproom/BH_Dragon_Mountain,_The.png)                             | (No Fly);.24wn3w3uwsune;.(Need Fly);exam gem                                    |
@@ -93,40 +103,38 @@
 | [Greek Forest, The](maproom/BH_Greek_Forest,_The.png)                                   | .12e6n                                                                          |
 | [Hades](maproom/BH_Hades.png)                                                           | .13e3s2en;push tombstone                                                        |
 | [Heliopolis v2](maproom/BH_Heliopolis_v2.jpg)                                           | .6w2u3sd6s;open door s;.2s3ws;open tapestry s;.s3u;open sun w;.w4u;ride chariot |
-| [Jake's Temple](maproom/BH_Jake's_Temple.png)                                           |   .5w2ses                                                                              |
-| [Jungle, The](maproom/BH_Jungle,_The.png)                                               |                                                                                 |
-| [Kara'sa](maproom/BH_Kara'sa.png)                                                       |                                                                                 |
-| [Kings Bazaar](maproom/BH_Kings_Bazaar.png)                                             |                                                                                 |
-| [Kuo-Toan Hamlet](maproom/BH_Kuo-Toan_Hamlet.png)                                       |                                                                                 |
+| [Jake's Temple](maproom/BH_Jake's_Temple.png)                                           | .5w2ses                                                                         |
+| [Jungle, The](maproom/BH_Jungle,_The.png)                                               | .3w                                                                             |
+| [Kara'sa](maproom/BH_Kara'sa.png)                                                       | .4e10nw4n3w7n3wn                                                                |
+| [Kings Bazaar](maproom/BH_Kings_Bazaar.png)                                             | .13e7se5s                                                                       |
+| [Kuo-Toan Hamlet](maproom/BH_Kuo-Toan_Hamlet.png)                                       | (Need Water Breathing);.e3s2es                                                  |
 | [Lair of the Succubi](maproom/BH_Lair_of_the_Succubi.png)                               |                                                                                 |
-| [Land of the Firenewts](maproom/BH_Land_of_the_Firenewts.png)                           |                                                                                 |
-| [Lycanthropia](maproom/BH_Lycanthropia.png)                                             |                                                                                 |
-| [Matterhorn Valley](maproom/BH_Matterhorn_Valley.png)                                   |                                                                                 |
-| [Moon Temple](maproom/BH_Moon_Temple.png)                                               |                                                                                 |
-| [Moon Temple Full](maproom/BH_Moon_Temple_Full.png)                                     |                                                                                 |
-| [Nia's Temple](maproom/BH_Nia's_Temple.png)                                             |                                                                                 |
-| [Otters Den](maproom/BH_Otters_Den.png)                                                 |                                                                                 |
-| [Park, The](maproom/BH_Park,_The.png)                                                   |                                                                                 |
-| [Pirate's Cove, The](maproom/BH_Pirate's_Cove,_The.png)                                 |                                                                                 |
-| [Quickling Forest, The](maproom/BH_Quickling_Forest,_The.png)                           |                                                                                 |
-| [School of Cholemry](maproom/BH_School_of_Cholemry.png)                                 |                                                                                 |
-| [Sun Temple Jungle](maproom/BH_Sun_Temple_Jungle.png)                                   |                                                                                 |
-| [Temple of Krom](maproom/BH_Temple_of_Krom.png)                                         |                                                                                 |
-| [Temple of Luna](maproom/BH_Temple_of_Luna.png)                                         |                                                                                 |
-| [Temple of the Sun](maproom/BH_Temple_of_the_Sun.png)                                   |                                                                                 |
-| [Temple of the Wind](maproom/BH_Temple_of_the_Wind.png)                                 |                                                                                 |
-| [Thordfalan Continent](maproom/BH_Thordfalan_Continent.jpg)                             |                                                                                 |
-| [Thordfalan Slavers](maproom/BH_Thordfalan_Slavers.png)                                 |                                                                                 |
-| [Thordfalan Volcano, The](maproom/BH_Thordfalan_Volcano,_The.png)                       |                                                                                 |
-| [Thunder Dome Arena](maproom/BH_Thunder_Dome_Arena.png)                                 |                                                                                 |
-| [Tomb of The Forever King](maproom/BH_Tomb_of_The_Forever_King.png)                     |                                                                                 |
-| [Town of Drexel, The](maproom/BH_Town_of_Drexel,_The.png)                               |                                                                                 |
-| [Troglodytes](maproom/BH_Troglodytes.png)                                               |                                                                                 |
-| [Village of the Kobolds, The](maproom/BH_Village_of_the_Kobolds,_The.png)               |                                                                                 |
-| [Wagoneer's Camp, The](maproom/BH_Wagoneer's_Camp,_The.png)                             |                                                                                 |
-| [Westwood](maproom/BH_Westwood.png)                                                     |                                                                                 |
-| [Witches Domain, The](maproom/BH_Witches_Domain,_The.png)                               |                                                                                 |
-| [OLD BH Kara'sa S3 01](maproom/OLD_BH_Kara'sa_S3_01.png)                                |                                                                                 |
+| [Land of the Firenewts](maproom/BH_Land_of_the_Firenewts.png)                           | .4wsw3se3s                                                                      |
+| [Lycanthropia](maproom/BH_Lycanthropia.png)                                             | .13e2s3es2e3s                                                                   |
+| [Matterhorn Valley](maproom/BH_Matterhorn_Valley.png)                                   | .12wn4d                                                                         |
+| [Moon Temple](maproom/BH_Moon_Temple_Full.png)                                          | .11e4s2e2s2wn2u;enter moonbeams                                                 |
+| [Nia's Temple](maproom/BH_Nia's_Temple.png)                                             | .4e6n10w                                                                        |
+| [Otters Den](maproom/BH_Otters_Den.png)                                                 | .13e5n                                                                          |
+| [Park, The](maproom/BH_Park,_The.png)                                                   | .11en                                                                           |
+| [Pirate's Cove, The](maproom/BH_Pirate's_Cove,_The.png)                                 | .e3sw                                                                           |
+| [Quickling Forest, The](maproom/BH_Quickling_Forest,_The.png)                           | .13e2s                                                                          |
+| [School of Cholemry](maproom/BH_School_of_Cholemry.png)                                 | .w3n                                                                            |
+| [Temple of Krom](maproom/BH_Temple_of_Krom.png)                                         | .4wsw3sw                                                                        |
+| [Temple of Luna](maproom/BH_Temple_of_Luna.png)                                         | .11e3s                                                                          |
+| [Temple of the Sun](maproom/BH_Temple_of_the_Sun.png)                                   | .6w2u3sd6s; open door;.s                                                        |
+| [Temple of the Sun and Jungle](maproom/BH_Sun_Temple_Jungle.png)                        | .6w2u3sd6s; open door;.s                                                        |
+| [Temple of the Wind](maproom/BH_Temple_of_the_Wind.png)                                 | .e3n5e3nenenen                                                                  |
+| [Thordfalan Slavers](maproom/BH_Thordfalan_Slavers.png)                                 | .4e10nw4n4w                                                                     |
+| [Thordfalan Volcano, The](maproom/BH_Thordfalan_Volcano,_The.png)                       | (No Fly);.25e6neden;open gate;.6e;open gate;.e2ue;climb up;climb up             |
+| [Thunder Dome Arena](maproom/BH_Thunder_Dome_Arena.png)                                 | .4e10nw4ne                                                                      |
+| [Tomb of The Forever King](maproom/BH_Tomb_of_The_Forever_King.png)                     | .23w5nu                                                                         |
+| [Town of Drexel, The](maproom/BH_Town_of_Drexel,_The.png)                               | .25e6neden                                                                      |
+| [Troglodytes](maproom/BH_Troglodytes.png)                                               | .16e3ne2s                                                                       |
+| [Village of the Kobolds, The](maproom/BH_Village_of_the_Kobolds,_The.png)               | .w6s                                                                            |
+| [Wagoneer's Camp, The](maproom/BH_Wagoneer's_Camp,_The.png)                             | .13e4s                                                                          |
+| [Weasel's Den](maproom/BH_Bal_Harbor_Army_Encampment.png)                 | .4e6n                                                                           |
+| [Westwood](maproom/BH_Westwood.png)                                                     | .12w                                                                            |
+| [Witches Domain, The](maproom/BH_Witches_Domain,_The.png)                               | .16e3nen2e; open bush;.n                                                        |
 
 ## EU Maps
 - [Abyssal Vortex 01](maproom/EU_Abyssal_Vortex_01.JPG)
