@@ -6,7 +6,6 @@
 - [Ly Maps](#ly-maps)
 - [Se Maps](#se-maps)
 - [SS Maps](#ss-maps)
-- [Uncategorized Maps](#uncategorized-maps)
 - [Vk Maps](#vk-maps)
 
 
@@ -132,7 +131,7 @@
 | [Troglodytes](maproom/BH_Troglodytes.png)                                               | .16e3ne2s                                                                       |
 | [Village of the Kobolds, The](maproom/BH_Village_of_the_Kobolds,_The.png)               | .w6s                                                                            |
 | [Wagoneer's Camp, The](maproom/BH_Wagoneer's_Camp,_The.png)                             | .13e4s                                                                          |
-| [Weasel's Den](maproom/BH_Bal_Harbor_Army_Encampment.png)                 | .4e6n                                                                           |
+| [Weasel's Den](maproom/BH_Bal_Harbor_Army_Encampment.png)                               | .4e6n                                                                           |
 | [Westwood](maproom/BH_Westwood.png)                                                     | .12w                                                                            |
 | [Witches Domain, The](maproom/BH_Witches_Domain,_The.png)                               | .16e3nen2e; open bush;.n                                                        |
 
@@ -159,7 +158,6 @@
 - [Plane of Water Extension](maproom/Eu_Plane_of_Water_Extension.jpg)
 - [Stygia 01](maproom/EU_Stygia_01.JPG)
 - [Temporary Continent Image](maproom/Eu_Temporary_Continent_Image.jpg)
-- [OLD Eu Plane of Salt](maproom/OLD_Eu_Plane_of_Salt.jpg)
 
 ## Is Maps
 - [Argosian Wreckage, The](maproom/Is_Argosian_Wreckage,_The.png)
@@ -202,11 +200,6 @@
 - [Valley of R'Lyeh](maproom/Is_Valley_of_R'Lyeh.png)
 - [Valley of the Great Old Ones](maproom/Is_Valley_of_the_Great_Old_Ones.jpg)
 - [Valley of the Mage](maproom/Is_Valley_of_the_Mage.png)
-- [OLD Is Canaa & Canaa's Wharf - Boats](maproom/OLD_Is_Canaa_&_Canaa's_Wharf_-_Boats.png)
-- [OLD Is Canaa & Canaa's Wharf - Entrance](maproom/OLD_Is_Canaa_&_Canaa's_Wharf_-_Entrance.png)
-- [OLD Is Canaa & Canaa's Wharf - Lower](maproom/OLD_Is_Canaa_&_Canaa's_Wharf_-_Lower.png)
-- [OLD Is Canaa & Canaa's Wharf - Upper](maproom/OLD_Is_Canaa_&_Canaa's_Wharf_-_Upper.png)
-- [OLD Is Temple of Neptune](maproom/OLD_Is_Temple_of_Neptune.png)
 
 ## Ly Maps
 - [ Ly Poseidon's Realm,Ly Sewers of Lyme, The](maproom/_Ly_Poseidon's_Realm,Ly_Sewers_of_Lyme,_The.png)
@@ -240,9 +233,6 @@
 - [The Spire of Good and Evil](maproom/Ly_The_Spire_of_Good_and_Evil.jpg)
 - [Tiger Temple](maproom/Ly_Tiger_Temple.png)
 - [Valley of Dust and Fire](maproom/Ly_Valley_of_Dust_and_Fire.png)
-- [OLD Ly Lost Cross, The](maproom/OLD_Ly_Lost_Cross,_The.png)
-- [OLD Ly Lyme Town](maproom/OLD_Ly_Lyme_Town.png)
-- [OLD Ly Temple of Uranus](maproom/OLD_Ly_Temple_of_Uranus.png)
 
 ## Se Maps
 - [Se Clipper](maproom/Se_Clipper.png)
@@ -310,14 +300,8 @@
 - [Web of Lolth](maproom/SS_Web_of_Lolth.png)
 - [Xanthippe](maproom/SS_Xanthippe.png)
 
-## Uncategorized Maps
-- [nomap](maproom/nomap.png)
-- [OLD V1 Vk Carnival](maproom/OLD_V1_Vk_Carnival.png)
-
 ## Vk Maps
 - [ Vk Newbatia Downside, Vk Sub-Newbatian Mines](maproom/_Vk_Newbatia_Downside,_Vk_Sub-Newbatian_Mines.png)
-- [OLD Vk Newbatia School S3 01](maproom/OLD_Vk_Newbatia_School_S3_01.png)
-- [OLD Vk Newbatia School S3 02](maproom/OLD_Vk_Newbatia_School_S3_02.png)
 - [Autumnal Forest](maproom/Vk_Autumnal_Forest.png)
 - [Blaster's Temple](maproom/Vk_Blaster's_Temple.png)
 - [Burbalangs](maproom/Vk_Burbalangs.png)
