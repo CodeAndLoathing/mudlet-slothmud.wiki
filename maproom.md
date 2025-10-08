@@ -169,48 +169,46 @@
 
 
 ## IS Maps
-| Area                                                                        | Run |
-| --------------------------------------------------------------------------- | --- |
-| [Argosian Wreckage, The](maproom/Is_Argosian_Wreckage,_The.png)             |     |
-| [Athenaeum](maproom/Is_Athenaeum.jpg)                                       |     |
-| [Canaa and Canaa's Wharf](maproom/Is_Canaa_and_Canaa's_Wharf.png)           |     |
-| [Deemonee Warren](maproom/Is_Deemonee_Warren.png)                           |     |
-| [Dino Island Continent](maproom/Is_Dino_Island_Continent.jpg)               |     |
-| [Elemental School](maproom/Is_Elemental_School.png)                         |     |
-| [Enea's Temple](maproom/Is_Enea's_Temple.png)                               |     |
-| [Fireworks](maproom/Is_Fireworks.png)                                       |     |
-| [Forsaken Swamp](maproom/Is_Forsaken_Swamp.png)                             |     |
-| [Ghost Mansion](maproom/Is_Ghost_Mansion.png)                               |     |
-| [Infernite Mines](maproom/Is_Infernite_Mines.png)                           |     |
-| [Irda Sanctuary](maproom/Is_Irda_Sanctuary.png)                             |     |
-| [Island, The](maproom/Is_Island,_The.png)                                   |     |
-| [Jungles of SessInek](maproom/Is_Jungles_of_SessInek.jpg)                   |     |
-| [Kingdom of Jrontauq](maproom/Is_Kingdom_of_Jrontauq.png)                   |     |
-| [L.A.A.A.A.M](maproom/Is_L.A.A.A.A.M.png)                                   |     |
-| [Orc Mines](maproom/Is_Orc_Mines.png)                                       |     |
-| [Palace of Thalassas](maproom/Is_Palace_of_Thalassas.png)                   |     |
-| [Palace of Thalassas-Upper](maproom/Is_Palace_of_Thalassas-Upper.png)       |     |
-| [Prison of King Cicero](maproom/Is_Prison_of_King_Cicero.png)               |     |
-| [Rainbow Valley, The](maproom/Is_Rainbow_Valley,_The.png)                   |     |
-| [Ravens Roost Inn](maproom/Is_Ravens_Roost_Inn.jpg)                         |     |
-| [Ravens Roost Inn](maproom/Is_Ravens_Roost_Inn.png)                         |     |
-| [Saurian Frontier](maproom/Is_Saurian_Frontier.png)                         |     |
-| [Siren's Rock](maproom/Is_Siren's_Rock.png)                                 |     |
-| [Tabaxi Wilds](maproom/Is_Tabaxi_Wilds.png)                                 |     |
-| [Tarot, The](maproom/Is_Tarot,_The.png)                                     |     |
-| [Tarot Manor](maproom/Is_Tarot_Manor.png)                                   |     |
-| [Tarot Maze](maproom/Is_Tarot_Maze.png)                                     |     |
-| [Tel Makor](maproom/Is_Tel_Makor.png)                                       |     |
-| [Temple Of Neptune](maproom/Is_Temple_Of_Neptune.jpg)                       |     |
-| [Temple of Tepeyollotl](maproom/Is_Temple_of_Tepeyollotl.png)               |     |
-| [Thalassas](maproom/Is_Thalassas.png)                                       |     |
-| [Thalassian Savanna](maproom/Is_Thalassian_Savanna.jpg)                     |     |
-| [The Amaryllian Pass](maproom/Is_The_Amaryllian_Pass.jpg)                   |     |
-| [The Moors of GrValdh](maproom/Is_The_Moors_of_GrValdh.jpg)                 |     |
-| [Undead Midgaard](maproom/Is_Undead_Midgaard.png)                           |     |
-| [Valley of R'Lyeh](maproom/Is_Valley_of_R'Lyeh.png)                         |     |
-| [Valley of the Great Old Ones](maproom/Is_Valley_of_the_Great_Old_Ones.jpg) |     |
-| [Valley of the Mage](maproom/Is_Valley_of_the_Mage.png)                     |     |
+| Area                                                                                                          | Run                                                                                                                                                                                                       |
+| ------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Island, The](maproom/Is_Island,_The.png)                                                                     | **recall** <br/> gate innkeeper-john                                                                                                                                                                      |
+| [Argosian Wreckage, The](maproom/Is_Argosian_Wreckage,_The.png)                                               | .3esesesenen7es3e2n2enwd                                                                                                                                                                                  |
+| [Athenaeum](maproom/Is_Athenaeum.jpg)                                                                         | .3enenenennwnnw                                                                                                                                                                                           |
+| [Canaa and Canaa's Wharf](maproom/Is_Canaa_and_Canaa's_Wharf.png)                                             | .3es3e2n7e2ueu11e7s4eses4e3un                                                                                                                                                                             |
+| [Deemonee Warren](maproom/Is_Deemonee_Warren.png)                                                             |                                                                                                                                                                                                           |
+| [Elemental School](maproom/Is_Elemental_School.png)                                                           | pop a school pass; use pass at Delesor in Thalassas                                                                                                                                                       |
+| [Enea's Temple](maproom/Is_Enea's_Temple.png)                                                                 | .3s                                                                                                                                                                                                       |
+| [Fireworks](maproom/Is_Fireworks.png)                                                                         | .3eseses2es2uede3sw                                                                                                                                                                                       |
+| [Forsaken Swamp](maproom/Is_Forsaken_Swamp.png)                                                               | .3enenenen                                                                                                                                                                                                |
+| [Ghost Mansion](maproom/Is_Ghost_Mansion.png)                                                                 | (Need Fly); .3es3e2n7e2ueu12e                                                                                                                                                                             |
+| [Infernite Mines](maproom/Is_Infernite_Mines.png)                                                             | pushed into area by lava stream in Undead Midgaard                                                                                                                                                        |
+| [Irda Sanctuary](maproom/Is_Irda_Sanctuary.png)                                                               | .5w6s2w                                                                                                                                                                                                   |
+| [Jungles of SessInek](maproom/Is_Jungles_of_SessInek.jpg)                                                     | (water breathing); .3es3e2n3e;flee s; .e4se2s2ese3de3sed2s2d; flee d; .eu; open crest; .2s2e3s2e                                                                                                          |
+| [Kingdom of Jrontauq](maproom/Is_Kingdom_of_Jrontauq.png)                                                     | .3enw                                                                                                                                                                                                     |
+| [L.A.A.A.A.M](maproom/Is_L.A.A.A.A.M.png)                                                                     | .3eseses2es2uede3sw4s10ws; pick door w; open door w; .w                                                                                                                                                   |
+| [Orc Mines](maproom/Is_Orc_Mines.png)                                                                         | .4e                                                                                                                                                                                                       |
+| [Palace of Thalassas](maproom/Is_Palace_of_Thalassas.png)                                                     | .3eseses2es2uede3s3u                                                                                                                                                                                      |
+| [Palace of Thalassas-Upper](maproom/Is_Palace_of_Thalassas-Upper.png)                                         | .3eseses2es2uede3s3u                                                                                                                                                                                      |
+| [Prison of King Cicero](maproom/Is_Prison_of_King_Cicero.png)                                                 | .3ed                                                                                                                                                                                                      |
+| [Rainbow Valley, The](maproom/Is_Rainbow_Valley,_The.png)                                                     | .3eseses3e2n2e4es; .3e2n2e2n2wu2eu3w2nu3enunesunwun                                                                                                                                                       |
+| [Ravens Roost Inn](maproom/Is_Ravens_Roost_Inn.jpg) <br/> [Ravens Roost Inn](maproom/Is_Ravens_Roost_Inn.png) | Gate Balthazar; .esee3sw4sedssw                                                                                                                                                                           |
+| [Saurian Frontier](maproom/Is_Saurian_Frontier.png)                                                           | From Balthazar: .es2e3sw4sed2seueue3d2e2s3e2de                                                                                                                                                            |
+| [Siren's Rock](maproom/Is_Siren's_Rock.png)                                                                   | .5w3s                                                                                                                                                                                                     |
+| [Tabaxi Wilds](maproom/Is_Tabaxi_Wilds.png)                                                                   | .3es2en; open door; .3nuw; open door n; .n; open box; .s2wnwswnw2sw2n3w                                                                                                                                   |
+| [Tarot, The](maproom/Is_Tarot,_The.png)                                                                       | .3es2en; open door; .3nuw                                                                                                                                                                                 |
+| [Tarot Manor](maproom/Is_Tarot_Manor.png)                                                                     | .3es2en                                                                                                                                                                                                   |
+| [Tarot Maze](maproom/Is_Tarot_Maze.png)                                                                       | .3es2en; open door; .3nuw; open door n;.n; open box;                                                                                                                                                      |
+| [Tel Makor](maproom/Is_Tel_Makor.png)                                                                         | .3es3e2n7e2ueu11e                                                                                                                                                                                         |
+| [Temple Of Neptune](maproom/Is_Temple_Of_Neptune.jpg)                                                         | .3eseses2ee2n2e4es3en                                                                                                                                                                                     |
+| [Temple of Tepeyollotl](maproom/Is_Temple_of_Tepeyollotl.png)                                                 | (Do not fly, but DO dark cloak, darkness, invis, water breathe, and stalk while running!) .3es3e2n3e3s; push column; open trapdoor up; .use; open doors east; flee e; flee e; .4n; open gates up; .unenun |
+| [Thalassas](maproom/Is_Thalassas.png)                                                                         | .3eseses2es2uede3sw                                                                                                                                                                                       |
+| [Thalassian Savanna](maproom/Is_Thalassian_Savanna.jpg)                                                       | .eseessswsss from Balthazar Rainbow valley                                                                                                                                                                |
+| [The Amaryllian Pass](maproom/Is_The_Amaryllian_Pass.jpg)                                                     | From Thalassas: .3eseses2es2ueden                                                                                                                                                                         |
+| [The Moors of GrValdh](maproom/Is_The_Moors_of_GrValdh.jpg)                                                   | (Water Breathe!); .3es3e2n3e; flee s; .e4se2s2ese3de3sed2ds2d; flee d; .eu; open crest; .2s2e3s4en3es;flee e; flee n; .w3nen2e                                                                            |
+| [Undead Midgaard](maproom/Is_Undead_Midgaard.png)                                                             | .3es3e2n7e                                                                                                                                                                                                |
+| [Valley of R'Lyeh](maproom/Is_Valley_of_R'Lyeh.png)                                                           | .3es3e2n3e4s                                                                                                                                                                                              |
+| [Valley of the Great Old Ones](maproom/Is_Valley_of_the_Great_Old_Ones.jpg)                                   | (From Ancient Dock) .9es3e2n3e                                                                                                                                                                            |
+| [Valley of the Mage](maproom/Is_Valley_of_the_Mage.png)                                                       | .3enenen2es2e2ses2e                                                                                                                                                                                       |
 
 
 
