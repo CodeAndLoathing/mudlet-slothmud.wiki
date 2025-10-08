@@ -11,69 +11,69 @@
 
 
 ## AH Maps
-| Area                                                                                | Run |
-| ----------------------------------------------------------------------------------- | --- |
-| [Air Plane](maproom/AH_Air_Plane.png)                                               |     |
-| [Aisholm Town](maproom/AH_Aisholm_Town.png)                                         |     |
-| [Akasha's Temple](maproom/AH_Akasha's_Temple.png)                                   |     |
-| [Alana's Temple](maproom/AH_Alana's_Temple.png)                                     |     |
-| [An Icy Mountain Trail](maproom/AH_An_Icy_Mountain_Trail.png)                       |     |
-| [Castle Black](maproom/AH_Castle_Black.png)                                         |     |
-| [Castle Roogna](maproom/AH_Castle_Roogna.png)                                       |     |
-| [Castle Zodiac](maproom/AH_Castle_Zodiac.png)                                       |     |
-| [Cemetery of Sheol](maproom/AH_Cemetery_of_Sheol.png)                               |     |
-| [Chaeston Tower](maproom/AH_Chaeston_Tower.png)                                     |     |
-| [City of Ice](maproom/AH_City_of_Ice.png)                                           |     |
-| [Cleric's Tower](maproom/AH_Cleric's_Tower.png)                                     |     |
-| [Crypt, The](maproom/AH_Crypt,_The.png)                                             |     |
-| [Dao Citadel, The](maproom/AH_Dao_Citadel,_The.png)                                 |     |
-| [Dark Chasm](maproom/AH_Dark_Chasm.png)                                             |     |
-| [Dark Dreams](maproom/AH_Dark_Dreams.png)                                           |     |
-| [Deep Seam](maproom/AH_Deep_Seam.png)                                               |     |
-| [Diabolan Valley Encampment](maproom/AH_Diabolan_Valley_Encampment.png)             |     |
-| [Diabolan-Sardaukar Citadel, The](maproom/AH_Diabolan-Sardaukar_Citadel,_The.png)   |     |
-| [Drakkan Forest](maproom/AH_Drakkan_Forest.png)                                     |     |
-| [Earth Plane](maproom/AH_Earth_Plane.png)                                           |     |
-| [Elk Meadows](maproom/AH_Elk_Meadows.png)                                           |     |
-| [Ethereal Plane](maproom/AH_Ethereal_Plane.png)                                     |     |
-| [Fire Plane](maproom/AH_Fire_Plane.png)                                             |     |
-| [Forest of Grimm](maproom/AH_Forest_of_Grimm.jpg)                                   |     |
-| [Forest of the Damned](maproom/AH_Forest_of_the_Damned.png)                         |     |
-| [Formian Colony](maproom/AH_Formian_Colony.jpg)                                     |     |
-| [Frozen Tundra](maproom/AH_Frozen_Tundra.png)                                       |     |
-| [Gossameringue-on-the-Scuttleteau](maproom/AH_Gossameringue-on-the-Scuttleteau.png) |     |
-| [Hellwell](maproom/AH_Hellwell.png)                                                 |     |
-| [Herbalist Isle](maproom/AH_Herbalist_Isle.png)                                     |     |
-| [Herbalist Isle II](maproom/AH_Herbalist_Isle_II.png)                               |     |
-| [Highlands, The](maproom/AH_Highlands,_The.png)                                     |     |
-| [Hive, The](maproom/AH_Hive,_The.png)                                               |     |
-| [Ice Mountain](maproom/AH_Ice_Mountain.png)                                         |     |
-| [Iceglen](maproom/AH_Iceglen.png)                                                   |     |
-| [Judge's Temple](maproom/AH_Judge's_Temple.png)                                     |     |
-| [Kingdom Of Luilekkerland](maproom/AH_Kingdom_Of_Luilekkerland.jpg)                 |     |
-| [Kingdom Of Luilekkerland 02](maproom/AH_Kingdom_Of_Luilekkerland_02.jpg)           |     |
-| [Manor of Princess Fisica, The](maproom/AH_Manor_of_Princess_Fisica,_The.png)       |     |
-| [Mercurial Woods](maproom/AH_Mercurial_Woods.png)                                   |     |
-| [Mountain Trail, The](maproom/AH_Mountain_Trail,_The.png)                           |     |
-| [Negative Energy Plane](maproom/AH_Negative_Energy_Plane.png)                       |     |
-| [Nordik Trek, The](maproom/AH_Nordik_Trek,_The.png)                                 |     |
-| [Onyx Tower](maproom/AH_Onyx_Tower.png)                                             |     |
-| [Penguin Vale](maproom/AH_Penguin_Vale.png)                                         |     |
-| [Positive Energy Plane](maproom/AH_Positive_Energy_Plane.png)                       |     |
-| [Raven Glade](maproom/AH_Raven_Glade.png)                                           |     |
-| [Ruins of the High Tower](maproom/AH_Ruins_of_the_High_Tower.png)                   |     |
-| [Sakura Garden, The](maproom/AH_Sakura_Garden,_The.png)                             |     |
-| [Shadow Realm](maproom/AH_Shadow_Realm.png)                                         |     |
-| [Summit of Mount Mordin, The](maproom/AH_Summit_of_Mount_Mordin,_The.png)           |     |
-| [Thule Beach](maproom/AH_Thule_Beach.png)                                           |     |
-| [Thule Continent](maproom/AH_Thule_Continent.jpg)                                   |     |
-| [Titan's Isle](maproom/AH_Titan's_Isle.png)                                         |     |
-| [Unseen University](maproom/AH_Unseen_University.png)                               |     |
-| [Village of Sheol 01](maproom/AH_Village_of_Sheol_01.jpg)                           |     |
-| [Water Plane](maproom/AH_Water_Plane.png)                                           |     |
-| [Yooper's Logging Camp](maproom/AH_Yooper's_Logging_Camp.png)                       |     |
-| [Zwolfs](maproom/AH_Zwolfs.png)                                                     |     |
-| [OLD AH Village of Sheol 01](maproom/OLD_AH_Village_of_Sheol_01.png)                |     |
+| Area                                                                                | Run                                                                                                                                                                        |
+| ----------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Aisholm Town](maproom/AH_Aisholm_Town.png)                                         | **recall** <br/> gate innkeeper-goodwife                                                                                                                                   |
+| [Air Plane](maproom/AH_Air_Plane.png)                                               | .n2wn2wse2s; open crack; .w5u2w; open lens; enter lens; .dnesen2e3sen; flee east; .nen4ene2n; unlock door n; open door n; .2nw; climb staircase; .3e3s; open conduit e; .e |
+| [Akasha's Temple](maproom/AH_Akasha's_Temple.png)                                   | .6n2wn2wn2w4ununun; 3enun2w3u6su                                                                                                                                           |
+| [Alana's Temple](maproom/AH_Alana's_Temple.png)                                     | .6nwn4nd; taste chalice; 2wd4                                                                                                                                              |
+| [An Icy Mountain Trail](maproom/AH_An_Icy_Mountain_Trail.png)                       |                                                                                                                                                                            |
+| [Castle Black](maproom/AH_Castle_Black.png)                                         | use [invitation](https://eq.slothmud.org/?search=castle+black+invitation) on Thule                                                                                         |
+| [Castle Roogna](maproom/AH_Castle_Roogna.png)                                       | .3w; open furs; .2w                                                                                                                                                        |
+| [Castle Zodiac](maproom/AH_Castle_Zodiac.png)                                       | .n5es3ene4n3e                                                                                                                                                              |
+| [Cemetery of Sheol](maproom/AH_Cemetery_of_Sheol.png)                               | .6n2wn2wn2w4ununun2wun                                                                                                                                                     |
+| [Chaeston Tower](maproom/AH_Chaeston_Tower.png)                                     | .6nwn2wnd; taste chalice; .2wd3nwn                                                                                                                                         |
+| [City of Ice](maproom/AH_City_of_Ice.png)                                           | .3nw                                                                                                                                                                       |
+| [Cleric's Tower](maproom/AH_Cleric's_Tower.png)                                     |                                                	.2w3s2e4s10w                                                                                                                            |
+| [Crypt, The](maproom/AH_Crypt,_The.png)                                             |                                .6nwn2wnd; taste chalice; .2wd3n4w13n4w                                                                                                                                            |
+| [Dao Citadel, The](maproom/AH_Dao_Citadel,_The.png)                                 |                                                                                                                                                                            |
+| [Dark Chasm](maproom/AH_Dark_Chasm.png)                                             |                                                                                                                                                                            |
+| [Dark Dreams](maproom/AH_Dark_Dreams.png)                                           |                                                                                                                                                                            |
+| [Deep Seam](maproom/AH_Deep_Seam.png)                                               |                                                                                                                                                                            |
+| [Diabolan Valley Encampment](maproom/AH_Diabolan_Valley_Encampment.png)             |                                                                                                                                                                            |
+| [Diabolan-Sardaukar Citadel, The](maproom/AH_Diabolan-Sardaukar_Citadel,_The.png)   |                                                                                                                                                                            |
+| [Drakkan Forest](maproom/AH_Drakkan_Forest.png)                                     |                                                                                                                                                                            |
+| [Earth Plane](maproom/AH_Earth_Plane.png)                                           |                                                                                                                                                                            |
+| [Elk Meadows](maproom/AH_Elk_Meadows.png)                                           |                                                                                                                                                                            |
+| [Ethereal Plane](maproom/AH_Ethereal_Plane.png)                                     |                                                                                                                                                                            |
+| [Fire Plane](maproom/AH_Fire_Plane.png)                                             |                                                                                                                                                                            |
+| [Forest of Grimm](maproom/AH_Forest_of_Grimm.jpg)                                   |                                                                                                                                                                            |
+| [Forest of the Damned](maproom/AH_Forest_of_the_Damned.png)                         |                                                                                                                                                                            |
+| [Formian Colony](maproom/AH_Formian_Colony.jpg)                                     |                                                                                                                                                                            |
+| [Frozen Tundra](maproom/AH_Frozen_Tundra.png)                                       |                                                                                                                                                                            |
+| [Gossameringue-on-the-Scuttleteau](maproom/AH_Gossameringue-on-the-Scuttleteau.png) |                                                                                                                                                                            |
+| [Hellwell](maproom/AH_Hellwell.png)                                                 |                                                                                                                                                                            |
+| [Herbalist Isle](maproom/AH_Herbalist_Isle.png)                                     |                                                                                                                                                                            |
+| [Herbalist Isle II](maproom/AH_Herbalist_Isle_II.png)                               |                                                                                                                                                                            |
+| [Highlands, The](maproom/AH_Highlands,_The.png)                                     |                                                                                                                                                                            |
+| [Hive, The](maproom/AH_Hive,_The.png)                                               |                                                                                                                                                                            |
+| [Ice Mountain](maproom/AH_Ice_Mountain.png)                                         |                                                                                                                                                                            |
+| [Iceglen](maproom/AH_Iceglen.png)                                                   |                                                                                                                                                                            |
+| [Judge's Temple](maproom/AH_Judge's_Temple.png)                                     |                                                                                                                                                                            |
+| [Kingdom Of Luilekkerland](maproom/AH_Kingdom_Of_Luilekkerland.jpg)                 |                                                                                                                                                                            |
+| [Kingdom Of Luilekkerland 02](maproom/AH_Kingdom_Of_Luilekkerland_02.jpg)           |                                                                                                                                                                            |
+| [Manor of Princess Fisica, The](maproom/AH_Manor_of_Princess_Fisica,_The.png)       |                                                                                                                                                                            |
+| [Mercurial Woods](maproom/AH_Mercurial_Woods.png)                                   |                                                                                                                                                                            |
+| [Mountain Trail, The](maproom/AH_Mountain_Trail,_The.png)                           |                                                                                                                                                                            |
+| [Negative Energy Plane](maproom/AH_Negative_Energy_Plane.png)                       |                                                                                                                                                                            |
+| [Nordik Trek, The](maproom/AH_Nordik_Trek,_The.png)                                 |                                                                                                                                                                            |
+| [Onyx Tower](maproom/AH_Onyx_Tower.png)                                             |                                                                                                                                                                            |
+| [Penguin Vale](maproom/AH_Penguin_Vale.png)                                         |                                                                                                                                                                            |
+| [Positive Energy Plane](maproom/AH_Positive_Energy_Plane.png)                       |                                                                                                                                                                            |
+| [Raven Glade](maproom/AH_Raven_Glade.png)                                           |                                                                                                                                                                            |
+| [Ruins of the High Tower](maproom/AH_Ruins_of_the_High_Tower.png)                   |                                                                                                                                                                            |
+| [Sakura Garden, The](maproom/AH_Sakura_Garden,_The.png)                             |                                                                                                                                                                            |
+| [Shadow Realm](maproom/AH_Shadow_Realm.png)                                         |                                                                                                                                                                            |
+| [Summit of Mount Mordin, The](maproom/AH_Summit_of_Mount_Mordin,_The.png)           |                                                                                                                                                                            |
+| [Thule Beach](maproom/AH_Thule_Beach.png)                                           |                                                                                                                                                                            |
+| [Thule Continent](maproom/AH_Thule_Continent.jpg)                                   |                                                                                                                                                                            |
+| [Titan's Isle](maproom/AH_Titan's_Isle.png)                                         |                                                                                                                                                                            |
+| [Unseen University](maproom/AH_Unseen_University.png)                               |                                                                                                                                                                            |
+| [Village of Sheol 01](maproom/AH_Village_of_Sheol_01.jpg)                           |                                                                                                                                                                            |
+| [Water Plane](maproom/AH_Water_Plane.png)                                           |                                                                                                                                                                            |
+| [Yooper's Logging Camp](maproom/AH_Yooper's_Logging_Camp.png)                       |                                                                                                                                                                            |
+| [Zwolfs](maproom/AH_Zwolfs.png)                                                     |                                                                                                                                                                            |
+| [OLD AH Village of Sheol 01](maproom/OLD_AH_Village_of_Sheol_01.png)                |                                                                                                                                                                            |
 
 
 
