@@ -11,67 +11,71 @@
 
 
 ## AH Maps
-- [Air Plane](maproom/AH_Air_Plane.png)
-- [Aisholm Town](maproom/AH_Aisholm_Town.png)
-- [Akasha's Temple](maproom/AH_Akasha's_Temple.png)
-- [Alana's Temple](maproom/AH_Alana's_Temple.png)
-- [An Icy Mountain Trail](maproom/AH_An_Icy_Mountain_Trail.png)
-- [Castle Black](maproom/AH_Castle_Black.png)
-- [Castle Roogna](maproom/AH_Castle_Roogna.png)
-- [Castle Zodiac](maproom/AH_Castle_Zodiac.png)
-- [Cemetery of Sheol](maproom/AH_Cemetery_of_Sheol.png)
-- [Chaeston Tower](maproom/AH_Chaeston_Tower.png)
-- [City of Ice](maproom/AH_City_of_Ice.png)
-- [Cleric's Tower](maproom/AH_Cleric's_Tower.png)
-- [Crypt, The](maproom/AH_Crypt,_The.png)
-- [Dao Citadel, The](maproom/AH_Dao_Citadel,_The.png)
-- [Dark Chasm](maproom/AH_Dark_Chasm.png)
-- [Dark Dreams](maproom/AH_Dark_Dreams.png)
-- [Deep Seam](maproom/AH_Deep_Seam.png)
-- [Diabolan Valley Encampment](maproom/AH_Diabolan_Valley_Encampment.png)
-- [Diabolan-Sardaukar Citadel, The](maproom/AH_Diabolan-Sardaukar_Citadel,_The.png)
-- [Drakkan Forest](maproom/AH_Drakkan_Forest.png)
-- [Earth Plane](maproom/AH_Earth_Plane.png)
-- [Elk Meadows](maproom/AH_Elk_Meadows.png)
-- [Ethereal Plane](maproom/AH_Ethereal_Plane.png)
-- [Fire Plane](maproom/AH_Fire_Plane.png)
-- [Forest of Grimm](maproom/AH_Forest_of_Grimm.jpg)
-- [Forest of the Damned](maproom/AH_Forest_of_the_Damned.png)
-- [Formian Colony](maproom/AH_Formian_Colony.jpg)
-- [Frozen Tundra](maproom/AH_Frozen_Tundra.png)
-- [Gossameringue-on-the-Scuttleteau](maproom/AH_Gossameringue-on-the-Scuttleteau.png)
-- [Hellwell](maproom/AH_Hellwell.png)
-- [Herbalist Isle](maproom/AH_Herbalist_Isle.png)
-- [Herbalist Isle II](maproom/AH_Herbalist_Isle_II.png)
-- [Highlands, The](maproom/AH_Highlands,_The.png)
-- [Hive, The](maproom/AH_Hive,_The.png)
-- [Ice Mountain](maproom/AH_Ice_Mountain.png)
-- [Iceglen](maproom/AH_Iceglen.png)
-- [Judge's Temple](maproom/AH_Judge's_Temple.png)
-- [Kingdom Of Luilekkerland](maproom/AH_Kingdom_Of_Luilekkerland.jpg)
-- [Kingdom Of Luilekkerland 02](maproom/AH_Kingdom_Of_Luilekkerland_02.jpg)
-- [Manor of Princess Fisica, The](maproom/AH_Manor_of_Princess_Fisica,_The.png)
-- [Mercurial Woods](maproom/AH_Mercurial_Woods.png)
-- [Mountain Trail, The](maproom/AH_Mountain_Trail,_The.png)
-- [Negative Energy Plane](maproom/AH_Negative_Energy_Plane.png)
-- [Nordik Trek, The](maproom/AH_Nordik_Trek,_The.png)
-- [Onyx Tower](maproom/AH_Onyx_Tower.png)
-- [Penguin Vale](maproom/AH_Penguin_Vale.png)
-- [Positive Energy Plane](maproom/AH_Positive_Energy_Plane.png)
-- [Raven Glade](maproom/AH_Raven_Glade.png)
-- [Ruins of the High Tower](maproom/AH_Ruins_of_the_High_Tower.png)
-- [Sakura Garden, The](maproom/AH_Sakura_Garden,_The.png)
-- [Shadow Realm](maproom/AH_Shadow_Realm.png)
-- [Summit of Mount Mordin, The](maproom/AH_Summit_of_Mount_Mordin,_The.png)
-- [Thule Beach](maproom/AH_Thule_Beach.png)
-- [Thule Continent](maproom/AH_Thule_Continent.jpg)
-- [Titan's Isle](maproom/AH_Titan's_Isle.png)
-- [Unseen University](maproom/AH_Unseen_University.png)
-- [Village of Sheol 01](maproom/AH_Village_of_Sheol_01.jpg)
-- [Water Plane](maproom/AH_Water_Plane.png)
-- [Yooper's Logging Camp](maproom/AH_Yooper's_Logging_Camp.png)
-- [Zwolfs](maproom/AH_Zwolfs.png)
-- [OLD AH Village of Sheol 01](maproom/OLD_AH_Village_of_Sheol_01.png)
+| Area                                                                                | Run |
+| ----------------------------------------------------------------------------------- | --- |
+| [Air Plane](maproom/AH_Air_Plane.png)                                               |     |
+| [Aisholm Town](maproom/AH_Aisholm_Town.png)                                         |     |
+| [Akasha's Temple](maproom/AH_Akasha's_Temple.png)                                   |     |
+| [Alana's Temple](maproom/AH_Alana's_Temple.png)                                     |     |
+| [An Icy Mountain Trail](maproom/AH_An_Icy_Mountain_Trail.png)                       |     |
+| [Castle Black](maproom/AH_Castle_Black.png)                                         |     |
+| [Castle Roogna](maproom/AH_Castle_Roogna.png)                                       |     |
+| [Castle Zodiac](maproom/AH_Castle_Zodiac.png)                                       |     |
+| [Cemetery of Sheol](maproom/AH_Cemetery_of_Sheol.png)                               |     |
+| [Chaeston Tower](maproom/AH_Chaeston_Tower.png)                                     |     |
+| [City of Ice](maproom/AH_City_of_Ice.png)                                           |     |
+| [Cleric's Tower](maproom/AH_Cleric's_Tower.png)                                     |     |
+| [Crypt, The](maproom/AH_Crypt,_The.png)                                             |     |
+| [Dao Citadel, The](maproom/AH_Dao_Citadel,_The.png)                                 |     |
+| [Dark Chasm](maproom/AH_Dark_Chasm.png)                                             |     |
+| [Dark Dreams](maproom/AH_Dark_Dreams.png)                                           |     |
+| [Deep Seam](maproom/AH_Deep_Seam.png)                                               |     |
+| [Diabolan Valley Encampment](maproom/AH_Diabolan_Valley_Encampment.png)             |     |
+| [Diabolan-Sardaukar Citadel, The](maproom/AH_Diabolan-Sardaukar_Citadel,_The.png)   |     |
+| [Drakkan Forest](maproom/AH_Drakkan_Forest.png)                                     |     |
+| [Earth Plane](maproom/AH_Earth_Plane.png)                                           |     |
+| [Elk Meadows](maproom/AH_Elk_Meadows.png)                                           |     |
+| [Ethereal Plane](maproom/AH_Ethereal_Plane.png)                                     |     |
+| [Fire Plane](maproom/AH_Fire_Plane.png)                                             |     |
+| [Forest of Grimm](maproom/AH_Forest_of_Grimm.jpg)                                   |     |
+| [Forest of the Damned](maproom/AH_Forest_of_the_Damned.png)                         |     |
+| [Formian Colony](maproom/AH_Formian_Colony.jpg)                                     |     |
+| [Frozen Tundra](maproom/AH_Frozen_Tundra.png)                                       |     |
+| [Gossameringue-on-the-Scuttleteau](maproom/AH_Gossameringue-on-the-Scuttleteau.png) |     |
+| [Hellwell](maproom/AH_Hellwell.png)                                                 |     |
+| [Herbalist Isle](maproom/AH_Herbalist_Isle.png)                                     |     |
+| [Herbalist Isle II](maproom/AH_Herbalist_Isle_II.png)                               |     |
+| [Highlands, The](maproom/AH_Highlands,_The.png)                                     |     |
+| [Hive, The](maproom/AH_Hive,_The.png)                                               |     |
+| [Ice Mountain](maproom/AH_Ice_Mountain.png)                                         |     |
+| [Iceglen](maproom/AH_Iceglen.png)                                                   |     |
+| [Judge's Temple](maproom/AH_Judge's_Temple.png)                                     |     |
+| [Kingdom Of Luilekkerland](maproom/AH_Kingdom_Of_Luilekkerland.jpg)                 |     |
+| [Kingdom Of Luilekkerland 02](maproom/AH_Kingdom_Of_Luilekkerland_02.jpg)           |     |
+| [Manor of Princess Fisica, The](maproom/AH_Manor_of_Princess_Fisica,_The.png)       |     |
+| [Mercurial Woods](maproom/AH_Mercurial_Woods.png)                                   |     |
+| [Mountain Trail, The](maproom/AH_Mountain_Trail,_The.png)                           |     |
+| [Negative Energy Plane](maproom/AH_Negative_Energy_Plane.png)                       |     |
+| [Nordik Trek, The](maproom/AH_Nordik_Trek,_The.png)                                 |     |
+| [Onyx Tower](maproom/AH_Onyx_Tower.png)                                             |     |
+| [Penguin Vale](maproom/AH_Penguin_Vale.png)                                         |     |
+| [Positive Energy Plane](maproom/AH_Positive_Energy_Plane.png)                       |     |
+| [Raven Glade](maproom/AH_Raven_Glade.png)                                           |     |
+| [Ruins of the High Tower](maproom/AH_Ruins_of_the_High_Tower.png)                   |     |
+| [Sakura Garden, The](maproom/AH_Sakura_Garden,_The.png)                             |     |
+| [Shadow Realm](maproom/AH_Shadow_Realm.png)                                         |     |
+| [Summit of Mount Mordin, The](maproom/AH_Summit_of_Mount_Mordin,_The.png)           |     |
+| [Thule Beach](maproom/AH_Thule_Beach.png)                                           |     |
+| [Thule Continent](maproom/AH_Thule_Continent.jpg)                                   |     |
+| [Titan's Isle](maproom/AH_Titan's_Isle.png)                                         |     |
+| [Unseen University](maproom/AH_Unseen_University.png)                               |     |
+| [Village of Sheol 01](maproom/AH_Village_of_Sheol_01.jpg)                           |     |
+| [Water Plane](maproom/AH_Water_Plane.png)                                           |     |
+| [Yooper's Logging Camp](maproom/AH_Yooper's_Logging_Camp.png)                       |     |
+| [Zwolfs](maproom/AH_Zwolfs.png)                                                     |     |
+| [OLD AH Village of Sheol 01](maproom/OLD_AH_Village_of_Sheol_01.png)                |     |
+
+
 
 ## BH Maps
 | Area                                                                                    | Run                                                                                    |
@@ -135,71 +139,81 @@
 | [Westwood](maproom/BH_Westwood.png)                                                     | .12w                                                                                   |
 | [Witches Domain, The](maproom/BH_Witches_Domain,_The.png)                               | .16e3nen2e; open bush; .n                                                              |
 
+
+
 ## EU Maps
-- [Abyssal Vortex 01](maproom/EU_Abyssal_Vortex_01.JPG)
-- [Avernus 01](maproom/EU_Avernus_01.JPG)
-- [Caina 01](maproom/EU_Caina_01.JPG)
-- [City of Dis 01](maproom/EU_City_of_Dis_01.JPG)
-- [Gehenna 01](maproom/EU_Gehenna_01.JPG)
-- [Maladomini 01](maproom/EU_Maladomini_01.JPG)
-- [Malbolge 01](maproom/EU_Malbolge_01.JPG)
-- [Minauros 01](maproom/EU_Minauros_01.JPG)
-- [Nessus 01](maproom/EU_Nessus_01.JPG)
-- [Phlegethos 01](maproom/EU_Phlegethos_01.JPG)
-- [Planar Nexus](maproom/Eu_Planar_Nexus.jpg)
-- [Plane of Air Extension](maproom/Eu_Plane_of_Air_Extension.jpg)
-- [Plane of Earth Extension](maproom/Eu_Plane_of_Earth_Extension.jpg)
-- [Plane of Fire Extension](maproom/Eu_Plane_of_Fire_Extension.jpg)
-- [Plane of Ice 01](maproom/EU_Plane_of_Ice_01.JPG)
-- [Plane of Lightning](maproom/Eu_Plane_of_Lightning.jpg)
-- [Plane of Magma](maproom/Eu_Plane_of_Magma.jpg)
-- [Plane Of Salt](maproom/EU_Plane_Of_Salt.jpg)
-- [Plane of Smoke](maproom/Eu_Plane_of_Smoke.jpg)
-- [Plane of Water Extension](maproom/Eu_Plane_of_Water_Extension.jpg)
-- [Stygia 01](maproom/EU_Stygia_01.JPG)
-- [Temporary Continent Image](maproom/Eu_Temporary_Continent_Image.jpg)
+| Area                                                                  | Run |
+| --------------------------------------------------------------------- | --- |
+| [Abyssal Vortex 01](maproom/EU_Abyssal_Vortex_01.JPG)                 |     |
+| [Avernus 01](maproom/EU_Avernus_01.JPG)                               |     |
+| [Caina 01](maproom/EU_Caina_01.JPG)                                   |     |
+| [City of Dis 01](maproom/EU_City_of_Dis_01.JPG)                       |     |
+| [Gehenna 01](maproom/EU_Gehenna_01.JPG)                               |     |
+| [Maladomini 01](maproom/EU_Maladomini_01.JPG)                         |     |
+| [Malbolge 01](maproom/EU_Malbolge_01.JPG)                             |     |
+| [Minauros 01](maproom/EU_Minauros_01.JPG)                             |     |
+| [Nessus 01](maproom/EU_Nessus_01.JPG)                                 |     |
+| [Phlegethos 01](maproom/EU_Phlegethos_01.JPG)                         |     |
+| [Planar Nexus](maproom/Eu_Planar_Nexus.jpg)                           |     |
+| [Plane of Air Extension](maproom/Eu_Plane_of_Air_Extension.jpg)       |     |
+| [Plane of Earth Extension](maproom/Eu_Plane_of_Earth_Extension.jpg)   |     |
+| [Plane of Fire Extension](maproom/Eu_Plane_of_Fire_Extension.jpg)     |     |
+| [Plane of Ice 01](maproom/EU_Plane_of_Ice_01.JPG)                     |     |
+| [Plane of Lightning](maproom/Eu_Plane_of_Lightning.jpg)               |     |
+| [Plane of Magma](maproom/Eu_Plane_of_Magma.jpg)                       |     |
+| [Plane Of Salt](maproom/EU_Plane_Of_Salt.jpg)                         |     |
+| [Plane of Smoke](maproom/Eu_Plane_of_Smoke.jpg)                       |     |
+| [Plane of Water Extension](maproom/Eu_Plane_of_Water_Extension.jpg)   |     |
+| [Stygia 01](maproom/EU_Stygia_01.JPG)                                 |     |
+| [Temporary Continent Image](maproom/Eu_Temporary_Continent_Image.jpg) |     |
+
+
 
 ## IS Maps
-- [Argosian Wreckage, The](maproom/Is_Argosian_Wreckage,_The.png)
-- [Athenaeum](maproom/Is_Athenaeum.jpg)
-- [Canaa and Canaa's Wharf](maproom/Is_Canaa_and_Canaa's_Wharf.png)
-- [Deemonee Warren](maproom/Is_Deemonee_Warren.png)
-- [Dino Island Continent](maproom/Is_Dino_Island_Continent.jpg)
-- [Elemental School](maproom/Is_Elemental_School.png)
-- [Enea's Temple](maproom/Is_Enea's_Temple.png)
-- [Fireworks](maproom/Is_Fireworks.png)
-- [Forsaken Swamp](maproom/Is_Forsaken_Swamp.png)
-- [Ghost Mansion](maproom/Is_Ghost_Mansion.png)
-- [Infernite Mines](maproom/Is_Infernite_Mines.png)
-- [Irda Sanctuary](maproom/Is_Irda_Sanctuary.png)
-- [Island, The](maproom/Is_Island,_The.png)
-- [Jungles of SessInek](maproom/Is_Jungles_of_SessInek.jpg)
-- [Kingdom of Jrontauq](maproom/Is_Kingdom_of_Jrontauq.png)
-- [L.A.A.A.A.M](maproom/Is_L.A.A.A.A.M.png)
-- [Orc Mines](maproom/Is_Orc_Mines.png)
-- [Palace of Thalassas](maproom/Is_Palace_of_Thalassas.png)
-- [Palace of Thalassas-Upper](maproom/Is_Palace_of_Thalassas-Upper.png)
-- [Prison of King Cicero](maproom/Is_Prison_of_King_Cicero.png)
-- [Rainbow Valley, The](maproom/Is_Rainbow_Valley,_The.png)
-- [Ravens Roost Inn](maproom/Is_Ravens_Roost_Inn.jpg)
-- [Ravens Roost Inn](maproom/Is_Ravens_Roost_Inn.png)
-- [Saurian Frontier](maproom/Is_Saurian_Frontier.png)
-- [Siren's Rock](maproom/Is_Siren's_Rock.png)
-- [Tabaxi Wilds](maproom/Is_Tabaxi_Wilds.png)
-- [Tarot, The](maproom/Is_Tarot,_The.png)
-- [Tarot Manor](maproom/Is_Tarot_Manor.png)
-- [Tarot Maze](maproom/Is_Tarot_Maze.png)
-- [Tel Makor](maproom/Is_Tel_Makor.png)
-- [Temple Of Neptune](maproom/Is_Temple_Of_Neptune.jpg)
-- [Temple of Tepeyollotl](maproom/Is_Temple_of_Tepeyollotl.png)
-- [Thalassas](maproom/Is_Thalassas.png)
-- [Thalassian Savanna](maproom/Is_Thalassian_Savanna.jpg)
-- [The Amaryllian Pass](maproom/Is_The_Amaryllian_Pass.jpg)
-- [The Moors of GrValdh](maproom/Is_The_Moors_of_GrValdh.jpg)
-- [Undead Midgaard](maproom/Is_Undead_Midgaard.png)
-- [Valley of R'Lyeh](maproom/Is_Valley_of_R'Lyeh.png)
-- [Valley of the Great Old Ones](maproom/Is_Valley_of_the_Great_Old_Ones.jpg)
-- [Valley of the Mage](maproom/Is_Valley_of_the_Mage.png)
+| Area                                                                        | Run |
+| --------------------------------------------------------------------------- | --- |
+| [Argosian Wreckage, The](maproom/Is_Argosian_Wreckage,_The.png)             |     |
+| [Athenaeum](maproom/Is_Athenaeum.jpg)                                       |     |
+| [Canaa and Canaa's Wharf](maproom/Is_Canaa_and_Canaa's_Wharf.png)           |     |
+| [Deemonee Warren](maproom/Is_Deemonee_Warren.png)                           |     |
+| [Dino Island Continent](maproom/Is_Dino_Island_Continent.jpg)               |     |
+| [Elemental School](maproom/Is_Elemental_School.png)                         |     |
+| [Enea's Temple](maproom/Is_Enea's_Temple.png)                               |     |
+| [Fireworks](maproom/Is_Fireworks.png)                                       |     |
+| [Forsaken Swamp](maproom/Is_Forsaken_Swamp.png)                             |     |
+| [Ghost Mansion](maproom/Is_Ghost_Mansion.png)                               |     |
+| [Infernite Mines](maproom/Is_Infernite_Mines.png)                           |     |
+| [Irda Sanctuary](maproom/Is_Irda_Sanctuary.png)                             |     |
+| [Island, The](maproom/Is_Island,_The.png)                                   |     |
+| [Jungles of SessInek](maproom/Is_Jungles_of_SessInek.jpg)                   |     |
+| [Kingdom of Jrontauq](maproom/Is_Kingdom_of_Jrontauq.png)                   |     |
+| [L.A.A.A.A.M](maproom/Is_L.A.A.A.A.M.png)                                   |     |
+| [Orc Mines](maproom/Is_Orc_Mines.png)                                       |     |
+| [Palace of Thalassas](maproom/Is_Palace_of_Thalassas.png)                   |     |
+| [Palace of Thalassas-Upper](maproom/Is_Palace_of_Thalassas-Upper.png)       |     |
+| [Prison of King Cicero](maproom/Is_Prison_of_King_Cicero.png)               |     |
+| [Rainbow Valley, The](maproom/Is_Rainbow_Valley,_The.png)                   |     |
+| [Ravens Roost Inn](maproom/Is_Ravens_Roost_Inn.jpg)                         |     |
+| [Ravens Roost Inn](maproom/Is_Ravens_Roost_Inn.png)                         |     |
+| [Saurian Frontier](maproom/Is_Saurian_Frontier.png)                         |     |
+| [Siren's Rock](maproom/Is_Siren's_Rock.png)                                 |     |
+| [Tabaxi Wilds](maproom/Is_Tabaxi_Wilds.png)                                 |     |
+| [Tarot, The](maproom/Is_Tarot,_The.png)                                     |     |
+| [Tarot Manor](maproom/Is_Tarot_Manor.png)                                   |     |
+| [Tarot Maze](maproom/Is_Tarot_Maze.png)                                     |     |
+| [Tel Makor](maproom/Is_Tel_Makor.png)                                       |     |
+| [Temple Of Neptune](maproom/Is_Temple_Of_Neptune.jpg)                       |     |
+| [Temple of Tepeyollotl](maproom/Is_Temple_of_Tepeyollotl.png)               |     |
+| [Thalassas](maproom/Is_Thalassas.png)                                       |     |
+| [Thalassian Savanna](maproom/Is_Thalassian_Savanna.jpg)                     |     |
+| [The Amaryllian Pass](maproom/Is_The_Amaryllian_Pass.jpg)                   |     |
+| [The Moors of GrValdh](maproom/Is_The_Moors_of_GrValdh.jpg)                 |     |
+| [Undead Midgaard](maproom/Is_Undead_Midgaard.png)                           |     |
+| [Valley of R'Lyeh](maproom/Is_Valley_of_R'Lyeh.png)                         |     |
+| [Valley of the Great Old Ones](maproom/Is_Valley_of_the_Great_Old_Ones.jpg) |     |
+| [Valley of the Mage](maproom/Is_Valley_of_the_Mage.png)                     |     |
+
+
 
 ## LY Maps
 | Area                                                                                                                    | Run                                                                                                                                                                                                                            |
@@ -225,81 +239,91 @@
 | [Ruins Of Gildebruun](maproom/Ly_Ruins_Of_Gildebruun.png)                                                               | .s5ed4enwu; open gate n; .n;open gate e; .ene3ne3n5wse2sw6s2w; open window s; .s; open door s; .3s; open door s; .s2wn                                                                                                         |
 | [Sewers of Lyme, The](maproom/Ly_Sewers_of_Lyme,_The.png)                                                               | .ene3n; open manhole                                                                                                                                                                                                           |
 | [Shadowlands](maproom/Ly_Shadowlands.png)                                                                               | hold [librombra](https://eq.slothmud.org/?search=librombra) at magnolia; use shadowgram                                                                                                                                        |
-| [Spire of Good and Evil, The](maproom/Ly_The_Spire_of_Good_and_Evil.jpg)                                                 | From Magnolia: .s5ed4enwu; open gate north; .n; open gate east; .e2ne2ne3n5ws; jump fence                                                                                                                                      |
-| [Subterranean Palace of the Undead](maproom/Ly_Subterranean_Palace_of_the_Undead.png)                                   |                                                                                                                                                                                                               	.s5ed4enwu; open gate; .n; close gate s; open gate e; .e; close gate; .e2ne2ne3n5w2sw11s                 |
-| [Temple of Blood](maproom/Ly_Temple_of_Blood.png)                                                                       |                                                                                                                                                                                                              .enes3enene2uses4e                  |
+| [Spire of Good and Evil, The](maproom/Ly_The_Spire_of_Good_and_Evil.jpg)                                                | From Magnolia: .s5ed4enwu; open gate north; .n; open gate east; .e2ne2ne3n5ws; jump fence                                                                                                                                      |
+| [Subterranean Palace of the Undead](maproom/Ly_Subterranean_Palace_of_the_Undead.png)                                   | .s5ed4enwu; open gate; .n; close gate s; open gate e; .e; close gate; .e2ne2ne3n5w2sw11s                                                                                                                                       |
+| [Temple of Blood](maproom/Ly_Temple_of_Blood.png)                                                                       | .enes3enene2uses4e                                                                                                                                                                                                             |
 | [Temple of Poseidon](maproom/Ly_Temple_of_Poseidon.png)                                                                 |                                                                                                                                                                                                                                |
 | [Temple of Uranus](maproom/Ly_Temple_of_Uranus.png)                                                                     | .ene9n5eu8wu4eu6wu4eu3wue3n; enter archway; Kill Zeus; enter portal                                                                                                                                                            |
 | [Temple of Yuan-Ti](maproom/Ly_Temple_of_Yuan-Ti.png)                                                                   |                                                                                                                                                                                                                                |
 | [The Lost Castle of Kitezh and Kitezh Lake](maproom/Ly_The_Lost_Castle_of_Kitezh_and_Kitezh_Lake.png)                   |                                                                                                                                                                                                                                |
-| [Tiger Temple](maproom/Ly_Tiger_Temple.png)                                                                             |                                                                                                                                                                                                         .s5ed4enwu; open trunk; .s                       |
-| [Valley of Dust and Fire](maproom/Ly_Valley_of_Dust_and_Fire.png)                                                       |                                                                                                                                                                                                     .s5ed4enwu; open gate; .n                           |
+| [Tiger Temple](maproom/Ly_Tiger_Temple.png)                                                                             | .s5ed4enwu; open trunk; .s                                                                                                                                                                                                     |
+| [Valley of Dust and Fire](maproom/Ly_Valley_of_Dust_and_Fire.png)                                                       | .s5ed4enwu; open gate; .n                                                                                                                                                                                                      |
+
+
 
 ## SE Maps
-- [Se Clipper](maproom/Se_Clipper.png)
+| Area                                 | Run |
+| ------------------------------------ | --- |
+| [Se Clipper](maproom/Se_Clipper.png) |     |
+
+
 
 ## SS Maps
-- [ SS Fairy Forest](maproom/_SS_Fairy_Forest.png)
-- [ SS Fairy Forest Expansion](maproom/_SS_Fairy_Forest_Expansion.png)
-- [OLD SS Grymlyns](maproom/OLD_SS_Grymlyns.png)
-- [OLD SS Rita's Temple](maproom/OLD_SS_Rita's_Temple.png)
-- [Arboretum](maproom/SS_Arboretum.png)
-- [Asheron](maproom/SS_Asheron.png)
-- [Barovia](maproom/SS_Barovia.png)
-- [Castle of Perseverance](maproom/SS_Castle_of_Perseverance.png)
-- [Centaurs' Domain](maproom/SS_Centaurs'_Domain.png)
-- [Citadel of Settlestone](maproom/SS_Citadel_of_Settlestone.png)
-- [City of the Undead](maproom/SS_City_of_the_Undead.png)
-- [City of Theris](maproom/SS_City_of_Theris.png)
-- [Crematory](maproom/SS_Crematory.png)
-- [Crossroads](maproom/SS_Crossroads.png)
-- [Dalina Mansion](maproom/SS_Dalina_Mansion.png)
-- [DemonWeb and Citadel, The](maproom/SS_DemonWeb_and_Citadel,_The.png)
-- [Derro Caverns](maproom/SS_Derro_Caverns.png)
-- [Dwarven Mountain, The](maproom/SS_Dwarven_Mountain,_The.png)
-- [Ettin Village](maproom/SS_Ettin_Village.png)
-- [Fairy Forest](maproom/SS_Fairy_Forest.png)
-- [Fairy Rest Tree](maproom/SS_Fairy_Rest_Tree.png)
-- [Griffons' Forest](maproom/SS_Griffons'_Forest.png)
-- [Grymlyns 01](maproom/SS_Grymlyns_01.jpg)
-- [Infirmary of Farlorne, The](maproom/SS_Infirmary_of_Farlorne,_The.png)
-- [Kendermore](maproom/SS_Kendermore.png)
-- [Kingdom of Salamis](maproom/SS_Kingdom_of_Salamis.png)
-- [Kozakura](maproom/SS_Kozakura.png)
-- [Labyrinth, The](maproom/SS_Labyrinth,_The.png)
-- [Lirgea](maproom/SS_Lirgea.png)
-- [M.A.G.I.C](maproom/SS_M.A.G.I.C.png)
-- [Mana Pools](maproom/SS_Mana_Pools.png)
-- [Mansion of the Mourned](maproom/SS_Mansion_of_the_Mourned.png)
-- [Maw, The](maproom/SS_Maw,_The.png)
-- [Mines of Moria, The](maproom/SS_Mines_of_Moria,_The.png)
-- [Ming's Temple](maproom/SS_Ming's_Temple.png)
-- [Murkwood](maproom/SS_Murkwood.png)
-- [Myconid Realms](maproom/SS_Myconid_Realms.png)
-- [Niebelung Beach](maproom/SS_Niebelung_Beach.png)
-- [Niebelung Continent](maproom/SS_Niebelung_Continent.JPG)
-- [Ogre Village and Caverns](maproom/SS_Ogre_Village_and_Caverns.png)
-- [Opera Symphonia](maproom/SS_Opera_Symphonia.png)
-- [Pagoda of Enlightenment](maproom/SS_Pagoda_of_Enlightenment.png)
-- [Phantom Creek](maproom/SS_Phantom_Creek.png)
-- [Ravenloft in Barovia](maproom/SS_Ravenloft_in_Barovia.png)
-- [Rita's Temple](maproom/SS_Rita's_Temple.png)
-- [River of Blood](maproom/SS_River_of_Blood.png)
-- [Sahaguins, The](maproom/SS_Sahaguins,_The.png)
-- [Settlestone](maproom/SS_Settlestone.png)
-- [Shadow Keep](maproom/SS_Shadow_Keep.png)
-- [Sin's Hold](maproom/SS_Sin's_Hold.png)
-- [Sky Elves](maproom/SS_Sky_Elves.png)
-- [Temple of Fiends](maproom/SS_Temple_of_Fiends.png)
-- [Temple Ruins](maproom/SS_Temple_Ruins.png)
-- [Tower of Nexialism](maproom/SS_Tower_of_Nexialism.png)
-- [Tower's Temple](maproom/SS_Tower's_Temple.png)
-- [Tysmiha's Temple of Magic](maproom/SS_Tysmiha's_Temple_of_Magic.png)
-- [Underdark, The](maproom/SS_Underdark,_The.png)
-- [Underdark 2, The](maproom/SS_Underdark_2,_The.png)
-- [Vampire Lair](maproom/SS_Vampire_Lair.png)
-- [Web of Lolth](maproom/SS_Web_of_Lolth.png)
-- [Xanthippe](maproom/SS_Xanthippe.png)
+| Area                                                                    | Run |
+| ----------------------------------------------------------------------- | --- |
+| [ SS Fairy Forest](maproom/_SS_Fairy_Forest.png)                        |     |
+| [ SS Fairy Forest Expansion](maproom/_SS_Fairy_Forest_Expansion.png)    |     |
+| [OLD SS Grymlyns](maproom/OLD_SS_Grymlyns.png)                          |     |
+| [OLD SS Rita's Temple](maproom/OLD_SS_Rita's_Temple.png)                |     |
+| [Arboretum](maproom/SS_Arboretum.png)                                   |     |
+| [Asheron](maproom/SS_Asheron.png)                                       |     |
+| [Barovia](maproom/SS_Barovia.png)                                       |     |
+| [Castle of Perseverance](maproom/SS_Castle_of_Perseverance.png)         |     |
+| [Centaurs' Domain](maproom/SS_Centaurs'_Domain.png)                     |     |
+| [Citadel of Settlestone](maproom/SS_Citadel_of_Settlestone.png)         |     |
+| [City of the Undead](maproom/SS_City_of_the_Undead.png)                 |     |
+| [City of Theris](maproom/SS_City_of_Theris.png)                         |     |
+| [Crematory](maproom/SS_Crematory.png)                                   |     |
+| [Crossroads](maproom/SS_Crossroads.png)                                 |     |
+| [Dalina Mansion](maproom/SS_Dalina_Mansion.png)                         |     |
+| [DemonWeb and Citadel, The](maproom/SS_DemonWeb_and_Citadel,_The.png)   |     |
+| [Derro Caverns](maproom/SS_Derro_Caverns.png)                           |     |
+| [Dwarven Mountain, The](maproom/SS_Dwarven_Mountain,_The.png)           |     |
+| [Ettin Village](maproom/SS_Ettin_Village.png)                           |     |
+| [Fairy Forest](maproom/SS_Fairy_Forest.png)                             |     |
+| [Fairy Rest Tree](maproom/SS_Fairy_Rest_Tree.png)                       |     |
+| [Griffons' Forest](maproom/SS_Griffons'_Forest.png)                     |     |
+| [Grymlyns 01](maproom/SS_Grymlyns_01.jpg)                               |     |
+| [Infirmary of Farlorne, The](maproom/SS_Infirmary_of_Farlorne,_The.png) |     |
+| [Kendermore](maproom/SS_Kendermore.png)                                 |     |
+| [Kingdom of Salamis](maproom/SS_Kingdom_of_Salamis.png)                 |     |
+| [Kozakura](maproom/SS_Kozakura.png)                                     |     |
+| [Labyrinth, The](maproom/SS_Labyrinth,_The.png)                         |     |
+| [Lirgea](maproom/SS_Lirgea.png)                                         |     |
+| [M.A.G.I.C](maproom/SS_M.A.G.I.C.png)                                   |     |
+| [Mana Pools](maproom/SS_Mana_Pools.png)                                 |     |
+| [Mansion of the Mourned](maproom/SS_Mansion_of_the_Mourned.png)         |     |
+| [Maw, The](maproom/SS_Maw,_The.png)                                     |     |
+| [Mines of Moria, The](maproom/SS_Mines_of_Moria,_The.png)               |     |
+| [Ming's Temple](maproom/SS_Ming's_Temple.png)                           |     |
+| [Murkwood](maproom/SS_Murkwood.png)                                     |     |
+| [Myconid Realms](maproom/SS_Myconid_Realms.png)                         |     |
+| [Niebelung Beach](maproom/SS_Niebelung_Beach.png)                       |     |
+| [Niebelung Continent](maproom/SS_Niebelung_Continent.JPG)               |     |
+| [Ogre Village and Caverns](maproom/SS_Ogre_Village_and_Caverns.png)     |     |
+| [Opera Symphonia](maproom/SS_Opera_Symphonia.png)                       |     |
+| [Pagoda of Enlightenment](maproom/SS_Pagoda_of_Enlightenment.png)       |     |
+| [Phantom Creek](maproom/SS_Phantom_Creek.png)                           |     |
+| [Ravenloft in Barovia](maproom/SS_Ravenloft_in_Barovia.png)             |     |
+| [Rita's Temple](maproom/SS_Rita's_Temple.png)                           |     |
+| [River of Blood](maproom/SS_River_of_Blood.png)                         |     |
+| [Sahaguins, The](maproom/SS_Sahaguins,_The.png)                         |     |
+| [Settlestone](maproom/SS_Settlestone.png)                               |     |
+| [Shadow Keep](maproom/SS_Shadow_Keep.png)                               |     |
+| [Sin's Hold](maproom/SS_Sin's_Hold.png)                                 |     |
+| [Sky Elves](maproom/SS_Sky_Elves.png)                                   |     |
+| [Temple of Fiends](maproom/SS_Temple_of_Fiends.png)                     |     |
+| [Temple Ruins](maproom/SS_Temple_Ruins.png)                             |     |
+| [Tower of Nexialism](maproom/SS_Tower_of_Nexialism.png)                 |     |
+| [Tower's Temple](maproom/SS_Tower's_Temple.png)                         |     |
+| [Tysmiha's Temple of Magic](maproom/SS_Tysmiha's_Temple_of_Magic.png)   |     |
+| [Underdark, The](maproom/SS_Underdark,_The.png)                         |     |
+| [Underdark 2, The](maproom/SS_Underdark_2,_The.png)                     |     |
+| [Vampire Lair](maproom/SS_Vampire_Lair.png)                             |     |
+| [Web of Lolth](maproom/SS_Web_of_Lolth.png)                             |     |
+| [Xanthippe](maproom/SS_Xanthippe.png)                                   |     |
+
+
 
 ## VK Maps
 | Area                                                                             | Run                                                                   |
