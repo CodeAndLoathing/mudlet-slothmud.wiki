@@ -105,8 +105,8 @@ TOTAL                                452,151
 -- top 100 items by points so far...
 a crimson tri-cornered hat           469,360  The Argosian Wreckage
 a crimson doublet                    469,360  The Argosian Wreckage
-the gloves of the crimson bucc       469,000  The Argosian Wreckage
 the cloak of the crimson bucca       469,000  The Argosian Wreckage
+the gloves of the crimson bucc       469,000  The Argosian Wreckage
 a spellbook covered in frost         442,300  Mount 'An Mystica
 a yellow diamond necklace            431,606  Ruins of Gildebruun
 the sleeves of dawnfire              431,606  Ruins of Gildebruun
@@ -129,13 +129,12 @@ a belt of liquid fire                294,280  Plane of Magma
 a dark book of many appendages       292,712  Water Plane Extension
 a pair of jade slippers              290,668  Plane of Air Extension
 a shield of fiendish delights        285,564  The Lower Planes - Maladomini
-a frost-covered hilt                 283,440  Plane of Ice
 a snowflake medallion                283,440  Plane of Ice
+a frost-covered hilt                 283,440  Plane of Ice
 a bauble of rejuvenation             282,520  The Summit of Mount Mordin
 an almanac                           282,016  The Lower Planes - Phlegethos
 some poisonous mold                  279,630  Mount 'An Mystica
 a set of jagged coralline glov       279,357  Water Plane Extension
-the torch of eternal light           269,542  Hellwell
 the torch of eternal light           269,542  Hellwell
 smoky sapphire sleeves               268,944  Plane of Smoke
 a multicolored mantle                266,000  Mansion of the Mourned
@@ -146,8 +145,8 @@ a manual of the wind                 257,040  Ch'ung Kuo
 marred magical mail                  256,800  Mansion of the Mourned
 the boots of serpentinous flam       251,424  Plane of Fire Extension
 a set of bronze dragonscale le       251,004  Water Plane Extension
-a bronze dragon scale                250,896  Water Plane Extension
 a set of copper dragonscale gr       250,896  Plane of Salt
+a bronze dragon scale                250,896  Water Plane Extension
 the draconis argenteis armis         249,204  Plane of Lightning
 a ruby dragonscale helmet            248,244  Plane of Magma
 a bracer of emerald flame            244,132  The Jungles of Sess'Inek
@@ -345,7 +344,6 @@ a giant tiger pelt                   114,192  Mount 'An Mystica
 a treatise on advanced transmu       114,128  Raven Glade
 a demon eye sceptre                  114,016  Hellwell
 a frozen eye                         114,016  Mount 'An Mystica
-a demon eye sceptre                  114,016  Hellwell
 a very, very brightly glowing        113,384  Raven Glade
 an ebony blade of darkness           113,292  Hades
 a book of impermeable secrets        113,118  Desert of Despair
@@ -353,8 +351,9 @@ the razor-sharp tail of the ne       113,058  Subterranean Palace of the Undead
 a bundle of glossy centaur hai       112,480  Dark Autumnal Forest
 a silver dragon scale                112,112  Draconian Lair
 Torch of Blue Flames                 111,860  Dalina Mansion
-TOTAL                             46,848,514  
-
+a fungal mesh                        111,824  The DemonWeb and Citadel
+braided rose stems                   111,660  Draconian Lair
+TOTAL                             46,688,440  
 ```
 
 ```
@@ -366,6 +365,7 @@ WITH top250 AS (
     FROM spiritObj s
     LEFT JOIN area a ON s.areaId = a.areaId
     WHERE NOT s.name LIKE '%*%' AND s.points >= 10000
+	GROUP BY a.name, s.line
     ORDER BY s.points DESC
     LIMIT 250
 )
