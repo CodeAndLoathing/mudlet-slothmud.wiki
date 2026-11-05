@@ -168,6 +168,7 @@ an almandine crystal ball            225,504  Ruins of Gildebruun
 an ancient talisman                  225,054  Mount 'An Mystica
 headband of the defender             225,000  Mount 'An Mystica
 a quartz shield                      224,675  Temple of Fiends
+a revered songbook                   224,252  The Lower Planes - Avernus
 a gold tooth                         221,904  Mount 'An Mystica
 the trident of avarice               221,470  The Lower Planes - Minauros
 an elusive spellbook                 219,856  The Lower Planes - Phlegethos
@@ -269,13 +270,16 @@ a Black Marble Sceptre of Blac       140,630  The Summit of Mount Mordin
 a hovering circle of rune ston       140,570  The Lower Planes - City of Dis
 a small wooden snake totem           140,532  The Lost Cross
 a bone sceptre of the chieftai       140,322  Mount 'An Mystica
+the tears of a fallen angel          139,956  The Lower Planes - Avernus
 gauntlets of crystal claws           139,908  Plane of Salt
 The Degrance Family Book of Ki       138,996  The Castle of the Family Degrance
+scripts of nature's renewal          138,870  The Sewers of Lyme
 a brown tattered parchment           138,512  Ch'ung Kuo
 a battered silver medallion          138,288  Pagoda
 a silver fish trinket                138,015  The Lost Castle of Kitezh and Kitezh Lake
 a pair of mosaic gloves              136,094  The Dark Covenant
 a choker of black flame              135,920  Plane of Smoke
+a prayerbook of solar hymns          135,586  The Spire of Good and Evil
 an ancient text of fathmori          135,108  The Pirate's Cove
 arcane gauntlets of the moon         134,910  The Moon Temple
 an apple green ring                  134,325  The Lost Castle of Kitezh and Kitezh Lake
@@ -287,6 +291,7 @@ a galavan body shield                133,452  The Rainbow Valley
 a tattered note                      133,020  Valley of the Mage
 a pearly bracelet                    132,840  The Lost Castle of Kitezh and Kitezh Lake
 a pair of blue felt slippers         132,468  Desert of Despair
+a large blue pearl                   132,444  Poseidon's Realm
 Holy Chalice of Ra                   132,140  Desert of Despair
 shadow pauldrons                     131,835  Mercurial Woods
 boots of molten lava                 131,404  The Thordfalan Volcano
@@ -340,6 +345,7 @@ a black dragon scale                 114,803  The Dragon Mountain
 a vial of saint's blood              114,510  Eden
 a belt of devilish dreams            114,360  Ruins of Gildebruun
 a spellbook of spatial translo       114,276  The Sewers of Lyme
+a cube of congealed slime            114,276  The Sewers of Lyme
 a giant tiger pelt                   114,192  Mount 'An Mystica
 a treatise on advanced transmu       114,128  Raven Glade
 a demon eye sceptre                  114,016  Hellwell
@@ -347,13 +353,7 @@ a frozen eye                         114,016  Mount 'An Mystica
 a very, very brightly glowing        113,384  Raven Glade
 an ebony blade of darkness           113,292  Hades
 a book of impermeable secrets        113,118  Desert of Despair
-the razor-sharp tail of the ne       113,058  Subterranean Palace of the Undead
-a bundle of glossy centaur hai       112,480  Dark Autumnal Forest
-a silver dragon scale                112,112  Draconian Lair
-Torch of Blue Flames                 111,860  Dalina Mansion
-a fungal mesh                        111,824  The DemonWeb and Citadel
-braided rose stems                   111,660  Draconian Lair
-TOTAL                             46,688,440  
+TOTAL                             46,900,830  
 ```
 
 ```
