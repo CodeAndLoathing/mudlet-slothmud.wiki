@@ -102,7 +102,7 @@ a lavender ellipsoid ioun ston        11,125  The Kingdom of Luilekkerland
 a lavender ellipsoid ioun ston        10,695  Plane of Earth Extension
 TOTAL                                452,151  
 
--- top 100 items by points so far...
+-- items worth 100k or more...
 a crimson tri-cornered hat           469,360  The Argosian Wreckage
 a crimson doublet                    469,360  The Argosian Wreckage
 the cloak of the crimson bucca       469,000  The Argosian Wreckage
@@ -353,7 +353,66 @@ a frozen eye                         114,016  Mount 'An Mystica
 a very, very brightly glowing        113,384  Raven Glade
 an ebony blade of darkness           113,292  Hades
 a book of impermeable secrets        113,118  Desert of Despair
-TOTAL                             46,900,830  
+the razor-sharp tail of the ne       113,058  Subterranean Palace of the Undead
+a bundle of glossy centaur hai       112,480  Dark Autumnal Forest
+a silver dragon scale                112,112  Draconian Lair
+Torch of Blue Flames                 111,860  Dalina Mansion
+a fungal mesh                        111,824  The DemonWeb and Citadel
+braided rose stems                   111,660  Draconian Lair
+shroud of goodness                   111,580  Eden
+a mithril gauntlet missing two       111,450  Dark Autumnal Forest
+a filthy loincloth                   111,450  Dark Autumnal Forest
+silk and deerskin walking boot       111,450  Dark Autumnal Forest
+lightning vest                       111,180  Iceglen
+a cloak of heavenly radiance         110,916  The Heliopolis
+a book of invocations                110,084  The Lower Planes - Avernus
+a pair of durs-hide boots            109,776  Kingdom of Jrontauq
+shield of the black rose             109,296  The Castle of the Family Degrance
+a bloodstone                         108,919  Kara'sa
+an azure armguard of might           108,834  Opera Symphonia
+a huge hammer                        108,608  Prison of King Cicero
+the gauntlets of unholy might        108,264  The Lower Planes - Caina
+a set of polished bone legging       108,120  Matterhorn Valley
+a shiny breast plate                 107,928  The Moon Temple
+a dragon's fang                      107,740  The Dragon Mountain
+a quartz shield                      107,280  Temple of Fiends
+a brontosaurus flank steak           107,184  Cloud Giants and Crater Lake
+some rare moss                       106,902  Mount 'An Mystica
+titanium boots                       105,774  Orc Mines
+the skin of a demon                  105,615  The Caverns of Matterhorn
+a pair of carbonatite gauntlet       105,580  The Dao Citadel
+a silver inlaid spellbook            105,378  The Lower Planes - Stygia
+a pair of devil's horns              105,315  The Lower Planes - Caina
+a Black Marble Sceptre of Blac       105,105  Tabaxi Wilds
+a vial of salt water                 104,715  The Underdark
+the holy gem of Omah                 104,580  Desert of Despair
+a dark book of many appendages       104,299  The Lower Planes - Stygia
+a mirror of shadows                  104,160  Negative Energy Plane
+shifting armor of flesh              104,125  Shadow Realm
+a sparkling luminescent bracel       103,992  Canaa & Canaa's Wharf
+a blue moonstone                     103,974  The Moon Temple
+The Crown Of Judgements Past         103,968  Temple of Neptune
+a scale of the glass dragon          103,935  Orc Mines
+a shirt of clotted mist              103,920  The Lost Castle of Kitezh and Kitezh Lake
+a hexagonal shaped token             103,670  Irda Sanctuary
+a lucky coin pendant                 103,649  The Lost Castle of Kitezh and Kitezh Lake
+the mask of the great thief          103,644  Temple Ruins
+a Black Marble Sceptre of Blac       103,520  The Caverns of Matterhorn
+a bracelet of fiendish charms        103,200  The Lower Planes - Stygia
+a vial of chloroform                 102,890  Dark Autumnal Forest
+a set of pearly white vambrace       102,802  The Summit of Mount Mordin
+a strand of silk webbing             102,546  Valley of R'Lyeh
+the essence of one revered           102,400  Mercurial Woods
+a gigantic spellbook                 101,881  The Lower Planes - Minauros
+a bottle of hatred                   101,728  Desert of Despair
+a songbook of courage                101,696  The Lower Planes - City of Dis
+a thick brightly glowing spell       101,696  The Lower Planes - Phlegethos
+the ankylosaurus tail                101,570  Saurian Frontier
+the boots of the pirate moon         100,780  The Argosian Wreckage
+pelt of the black panther            100,500  Den of Thieves
+skin of an ogre magi                 100,440  Desert of Despair
+a diamond shackle                    100,062  Negative Energy Plane
+TOTAL                             53,163,894  
 ```
 
 ```
@@ -364,10 +423,9 @@ WITH top250 AS (
         printf('%-32s', s.name) || printf('%12s', printf('%,d', CAST(s.points AS INTEGER))) || '  ' || COALESCE(a.name, '[Unknown Area ' || s.areaId || ']') AS output
     FROM spiritObj s
     LEFT JOIN area a ON s.areaId = a.areaId
-    WHERE NOT s.name LIKE '%*%' AND s.points >= 10000
+    WHERE NOT s.name LIKE '%*%' AND s.points >= 100000
 	GROUP BY a.name, s.line
     ORDER BY s.points DESC
-    LIMIT 250
 )
 SELECT output FROM (
     SELECT 0 AS grp, -1 AS pts, '-- hex' AS output
@@ -411,7 +469,7 @@ SELECT output FROM (
     FROM spiritObj s WHERE s.name LIKE 'a lavender ellipsoid ioun%' AND s.points >= 10000
 
     UNION ALL SELECT 15, -1, ''
-    UNION ALL SELECT 16, -1, '-- top 100 items by points so far...'
+    UNION ALL SELECT 16, -1, '-- items worth 100k or more...'
     UNION ALL
     SELECT 17, pts, output FROM top250
     UNION ALL SELECT 18, -1, printf('%-32s', 'TOTAL') || printf('%12s', printf('%,d', CAST(SUM(pts) AS INTEGER))) || '  '
